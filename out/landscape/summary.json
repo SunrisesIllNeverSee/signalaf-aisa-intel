@@ -1,0 +1,509 @@
+{
+  "orgs_profiled": 124,
+  "orgs_with_ai_roles_outside_eng": 101,
+  "roles_outside_eng": 231,
+  "functions": [
+    [
+      "Strategy & Transformation",
+      50
+    ],
+    [
+      "Legal, Risk & Security",
+      39
+    ],
+    [
+      "Early Careers",
+      26
+    ],
+    [
+      "Training & Enablement",
+      25
+    ],
+    [
+      "Clinical & Research",
+      13
+    ],
+    [
+      "AI Leadership",
+      12
+    ],
+    [
+      "Finance",
+      10
+    ],
+    [
+      "Data & Analytics",
+      10
+    ],
+    [
+      "Marketing & Sales",
+      9
+    ],
+    [
+      "HR & People",
+      9
+    ],
+    [
+      "Design & Creative",
+      8
+    ],
+    [
+      "Operations & Supply Chain",
+      7
+    ],
+    [
+      "Academia",
+      7
+    ],
+    [
+      "Customer Service",
+      3
+    ],
+    [
+      "Other",
+      3
+    ]
+  ],
+  "industry_groups": {
+    "Health & life sciences": {
+      "orgs": 12,
+      "with_ai_roles": 8
+    },
+    "Media & entertainment": {
+      "orgs": 11,
+      "with_ai_roles": 7
+    },
+    "Consulting & services": {
+      "orgs": 18,
+      "with_ai_roles": 15
+    },
+    "Other industries": {
+      "orgs": 13,
+      "with_ai_roles": 10
+    },
+    "Financial services": {
+      "orgs": 31,
+      "with_ai_roles": 25
+    },
+    "Industrial & hardware": {
+      "orgs": 14,
+      "with_ai_roles": 13
+    },
+    "Consumer & retail": {
+      "orgs": 11,
+      "with_ai_roles": 11
+    },
+    "Education": {
+      "orgs": 12,
+      "with_ai_roles": 10
+    },
+    "Government & nonprofit": {
+      "orgs": 2,
+      "with_ai_roles": 2
+    }
+  },
+  "grid": [
+    {
+      "group": "Health & life sciences",
+      "function": "Training & Enablement",
+      "roles": 2
+    },
+    {
+      "group": "Media & entertainment",
+      "function": "Marketing & Sales",
+      "roles": 1
+    },
+    {
+      "group": "Media & entertainment",
+      "function": "Training & Enablement",
+      "roles": 2
+    },
+    {
+      "group": "Consulting & services",
+      "function": "Customer Service",
+      "roles": 1
+    },
+    {
+      "group": "Consulting & services",
+      "function": "Strategy & Transformation",
+      "roles": 19
+    },
+    {
+      "group": "Consulting & services",
+      "function": "Training & Enablement",
+      "roles": 7
+    },
+    {
+      "group": "Other industries",
+      "function": "Training & Enablement",
+      "roles": 4
+    },
+    {
+      "group": "Other industries",
+      "function": "Legal, Risk & Security",
+      "roles": 4
+    },
+    {
+      "group": "Industrial & hardware",
+      "function": "Training & Enablement",
+      "roles": 3
+    },
+    {
+      "group": "Health & life sciences",
+      "function": "Legal, Risk & Security",
+      "roles": 5
+    },
+    {
+      "group": "Health & life sciences",
+      "function": "Operations & Supply Chain",
+      "roles": 2
+    },
+    {
+      "group": "Financial services",
+      "function": "Training & Enablement",
+      "roles": 5
+    },
+    {
+      "group": "Consumer & retail",
+      "function": "HR & People",
+      "roles": 2
+    },
+    {
+      "group": "Consumer & retail",
+      "function": "Early Careers",
+      "roles": 4
+    },
+    {
+      "group": "Industrial & hardware",
+      "function": "Marketing & Sales",
+      "roles": 3
+    },
+    {
+      "group": "Industrial & hardware",
+      "function": "AI Leadership",
+      "roles": 3
+    },
+    {
+      "group": "Industrial & hardware",
+      "function": "Early Careers",
+      "roles": 9
+    },
+    {
+      "group": "Education",
+      "function": "Training & Enablement",
+      "roles": 2
+    },
+    {
+      "group": "Financial services",
+      "function": "AI Leadership",
+      "roles": 5
+    },
+    {
+      "group": "Financial services",
+      "function": "Strategy & Transformation",
+      "roles": 13
+    },
+    {
+      "group": "Financial services",
+      "function": "Finance",
+      "roles": 4
+    },
+    {
+      "group": "Consulting & services",
+      "function": "HR & People",
+      "roles": 4
+    },
+    {
+      "group": "Consulting & services",
+      "function": "AI Leadership",
+      "roles": 3
+    },
+    {
+      "group": "Consulting & services",
+      "function": "Legal, Risk & Security",
+      "roles": 6
+    },
+    {
+      "group": "Financial services",
+      "function": "Legal, Risk & Security",
+      "roles": 15
+    },
+    {
+      "group": "Media & entertainment",
+      "function": "Customer Service",
+      "roles": 1
+    },
+    {
+      "group": "Media & entertainment",
+      "function": "Strategy & Transformation",
+      "roles": 4
+    },
+    {
+      "group": "Industrial & hardware",
+      "function": "HR & People",
+      "roles": 1
+    },
+    {
+      "group": "Education",
+      "function": "Early Careers",
+      "roles": 3
+    },
+    {
+      "group": "Consulting & services",
+      "function": "Data & Analytics",
+      "roles": 5
+    },
+    {
+      "group": "Consumer & retail",
+      "function": "Strategy & Transformation",
+      "roles": 2
+    },
+    {
+      "group": "Consulting & services",
+      "function": "Early Careers",
+      "roles": 2
+    },
+    {
+      "group": "Consulting & services",
+      "function": "Other",
+      "roles": 3
+    },
+    {
+      "group": "Consulting & services",
+      "function": "Marketing & Sales",
+      "roles": 1
+    },
+    {
+      "group": "Industrial & hardware",
+      "function": "Strategy & Transformation",
+      "roles": 3
+    },
+    {
+      "group": "Consulting & services",
+      "function": "Clinical & Research",
+      "roles": 1
+    },
+    {
+      "group": "Consumer & retail",
+      "function": "Legal, Risk & Security",
+      "roles": 2
+    },
+    {
+      "group": "Financial services",
+      "function": "Early Careers",
+      "roles": 5
+    },
+    {
+      "group": "Consulting & services",
+      "function": "Finance",
+      "roles": 2
+    },
+    {
+      "group": "Consulting & services",
+      "function": "Design & Creative",
+      "roles": 3
+    },
+    {
+      "group": "Industrial & hardware",
+      "function": "Legal, Risk & Security",
+      "roles": 4
+    },
+    {
+      "group": "Industrial & hardware",
+      "function": "Operations & Supply Chain",
+      "roles": 1
+    },
+    {
+      "group": "Industrial & hardware",
+      "function": "Finance",
+      "roles": 1
+    },
+    {
+      "group": "Financial services",
+      "function": "Customer Service",
+      "roles": 1
+    },
+    {
+      "group": "Health & life sciences",
+      "function": "Early Careers",
+      "roles": 2
+    },
+    {
+      "group": "Health & life sciences",
+      "function": "Design & Creative",
+      "roles": 2
+    },
+    {
+      "group": "Health & life sciences",
+      "function": "Strategy & Transformation",
+      "roles": 2
+    },
+    {
+      "group": "Education",
+      "function": "Clinical & Research",
+      "roles": 10
+    },
+    {
+      "group": "Other industries",
+      "function": "Strategy & Transformation",
+      "roles": 4
+    },
+    {
+      "group": "Education",
+      "function": "Legal, Risk & Security",
+      "roles": 1
+    },
+    {
+      "group": "Education",
+      "function": "Academia",
+      "roles": 7
+    },
+    {
+      "group": "Health & life sciences",
+      "function": "Clinical & Research",
+      "roles": 2
+    },
+    {
+      "group": "Financial services",
+      "function": "HR & People",
+      "roles": 1
+    },
+    {
+      "group": "Media & entertainment",
+      "function": "Legal, Risk & Security",
+      "roles": 2
+    },
+    {
+      "group": "Other industries",
+      "function": "Data & Analytics",
+      "roles": 2
+    },
+    {
+      "group": "Other industries",
+      "function": "Early Careers",
+      "roles": 1
+    },
+    {
+      "group": "Other industries",
+      "function": "Design & Creative",
+      "roles": 1
+    },
+    {
+      "group": "Other industries",
+      "function": "Marketing & Sales",
+      "roles": 1
+    },
+    {
+      "group": "Consumer & retail",
+      "function": "Finance",
+      "roles": 2
+    },
+    {
+      "group": "Financial services",
+      "function": "Operations & Supply Chain",
+      "roles": 2
+    },
+    {
+      "group": "Health & life sciences",
+      "function": "HR & People",
+      "roles": 1
+    },
+    {
+      "group": "Government & nonprofit",
+      "function": "Strategy & Transformation",
+      "roles": 2
+    },
+    {
+      "group": "Media & entertainment",
+      "function": "Design & Creative",
+      "roles": 1
+    },
+    {
+      "group": "Health & life sciences",
+      "function": "Marketing & Sales",
+      "roles": 1
+    },
+    {
+      "group": "Consumer & retail",
+      "function": "Marketing & Sales",
+      "roles": 1
+    },
+    {
+      "group": "Other industries",
+      "function": "AI Leadership",
+      "roles": 1
+    },
+    {
+      "group": "Media & entertainment",
+      "function": "Finance",
+      "roles": 1
+    },
+    {
+      "group": "Financial services",
+      "function": "Data & Analytics",
+      "roles": 1
+    },
+    {
+      "group": "Government & nonprofit",
+      "function": "Data & Analytics",
+      "roles": 1
+    },
+    {
+      "group": "Industrial & hardware",
+      "function": "Data & Analytics",
+      "roles": 1
+    },
+    {
+      "group": "Education",
+      "function": "Design & Creative",
+      "roles": 1
+    },
+    {
+      "group": "Education",
+      "function": "Marketing & Sales",
+      "roles": 1
+    },
+    {
+      "group": "Education",
+      "function": "Strategy & Transformation",
+      "roles": 1
+    },
+    {
+      "group": "Media & entertainment",
+      "function": "Operations & Supply Chain",
+      "roles": 1
+    },
+    {
+      "group": "Consumer & retail",
+      "function": "Operations & Supply Chain",
+      "roles": 1
+    }
+  ],
+  "leader_title_types": [
+    [
+      "Other AI leadership",
+      388
+    ],
+    [
+      "AI transformation",
+      94
+    ],
+    [
+      "Chief Digital / Innovation",
+      78
+    ],
+    [
+      "Chief AI / Head of AI",
+      54
+    ],
+    [
+      "People / HR",
+      48
+    ]
+  ],
+  "median_employees": 5300,
+  "spent_usd": 9.3168,
+  "calls": 613,
+  "ok_calls": 613,
+  "elapsed_s": 142.1
+}

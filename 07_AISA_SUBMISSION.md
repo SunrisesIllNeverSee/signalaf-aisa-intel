@@ -22,8 +22,15 @@ AIsa removed the need for separate Apollo and Brave contracts and keys. Its publ
 ## 3. Outcome
 - **20 non-software organizations** profiled (Deloitte, HSBC, Sanofi, Pfizer, PepsiCo, JPMorganChase, The New York Times, Emirates and others).
 - **48 AI roles outside engineering** found, for example *AI Monitoring & Governance Manager* (HSBC), *Administrative Assistant, AI Acceleration* (Pfizer), *Manager, AI Strategy & Enablement* (NYT) and *Patient Agentic Analytics* (Sanofi).
-- **95/95 calls succeeded. $1.43 for the final run, or $0.07 per organization** (actual billed cost from AIsa's cost header). $3.65 in total across all test runs.
+- **95/95 calls succeeded. $1.43 for the final run, or $0.07 per organization** (actual billed cost from AIsa's cost header). $13.46 in total across all runs, including the mid-market scan.
 - Every field carries its source API and timestamp. Verified data is kept separate from our own fit score.
+
+**Going wider: the mid-market map.** We then ran the pipeline on 231 mid-market organizations (200–10,000 staff) from 16 AI job-title searches, and profiled 124 non-software organizations: **101 are hiring AI roles outside engineering, 231 distinct roles in total** (613/613 calls, $9.32, 142 s, 8 parallel workers under a hard budget cap). Sorted by business function:
+- In financial services, risk, governance and security roles lead (15), ahead of strategy (13).
+- Consultancies hire to sell AI transformation (19 strategy roles).
+- HR is starting to own AI adoption: Head of HR AI Strategy & Enablement at On; Director, HR Systems & AI Enablement at Hasbro.
+- All 11 consumer and retail organizations are hiring. Customer service accounts for only 3 of 231 roles.
+Data: `out/landscape/` (orgs, roles, summary).
 
 **What we learned**
 - Company search doesn't return industry or headcount. We first ran without enrichment, saw the gap, and added Apollo enrich. That was 43% of spend.

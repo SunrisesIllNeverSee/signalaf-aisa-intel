@@ -6,7 +6,7 @@ _AI = re.compile(
     re.I,
 )
 _ENG = re.compile(
-    r"\b(engineer|engineering|developer|scientist|architect|programmer|devops|sre|researcher)\b",
+    r"(?<![a-z])(engineers?|engineering|developers?|scientists?|architects?|architecture|programmer|devops|sre|researcher|software|algorithm|mlops|data scien\w*|qa)(?![a-z])",
     re.I,
 )
 # Industries where AI adoption is "traditional software engineering" territory.
@@ -94,3 +94,31 @@ def is_news_hit(org_name, item):
     if not key:
         return False
     return key[0] in text.lower() and bool(_AI.search(text))
+
+
+# Ordered: the first matching function wins (specific functions before generic strategy words).
+_FUNCTIONS = [
+    ("Early Careers", r"\b(intern|internship|co-op|graduate|apprentice|studentship|phd student)\b"),
+    ("Academia", r"\b(professor|lecturer|faculty|phd|postdoc\w*|teaching)\b"),
+    ("Finance", r"\b(finance|financial|fp&a|accounting|accountant|treasury|tax|audit|auditor|controller|payroll|billing|investment)\b"),
+    ("Legal, Risk & Security", r"\b(legal|counsel|compliance|risk|governance|privacy|regulatory|policy|ethics|responsible|security|grc|soc)\b"),
+    ("Customer Service", r"\b(customer|support|service desk|care|cx|contact cent(er|re)|client service)\b"),
+    ("Marketing & Sales", r"\b(marketing|sales|commercial|growth|brand|content|seo|aeo|geo|communications|go-to-market|gtm|account|business development)\b"),
+    ("HR & People", r"\b(hr|human resources|people|talent|recruit\w*|workforce|employee experience)\b"),
+    ("Clinical & Research", r"\b(clinical|medical|patient|health|healthcare|research|scientific|pharma\w*|nurs\w*|drug|pathology)\b"),
+    ("Operations & Supply Chain", r"\b(operations?|ops|supply chain|logistics|procurement|manufactur\w*|plant|quality|finops|automation)\b"),
+    ("Training & Enablement", r"\b(training|learning|enablement|curriculum|instructional|coach|literacy|champion|engagement)\b"),
+    ("Design & Creative", r"\b(design|designer|ux|ui|artist|creative|motion graphic\w*)\b"),
+    ("Data & Analytics", r"\b(data|analytics|analyst|bi|insights)\b"),
+    ("Strategy & Transformation", r"\b(strategy|strategist|strategic|transformation|adoption|innovation|program|programme|portfolio|change|consult\w*|product|solutions?|value)\b"),
+    ("AI Leadership", r"\b(head|director|vice president|vp|chief|lead|leader|manager|principal)\b"),
+]
+_FUNCTIONS = [(n, re.compile(p, re.I)) for n, p in _FUNCTIONS]
+
+
+def job_function(title):
+    t = title or ""
+    for name, rx in _FUNCTIONS:
+        if rx.search(t):
+            return name
+    return "Other"

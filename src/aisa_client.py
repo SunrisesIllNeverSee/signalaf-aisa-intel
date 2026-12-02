@@ -2,6 +2,7 @@
 import json
 import os
 import re
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -24,15 +25,21 @@ class Ledger:
         self.cap_usd = cap_usd
         self.spent_usd = 0.0
         self.rows = []
+        self.lock = threading.RLock()
+        self.pending = 0.0
 
     def reserve(self, endpoint, est_usd):
-        if self.spent_usd + est_usd > self.cap_usd + 1e-9:
+      with self.lock:
+        if self.spent_usd + self.pending + est_usd > self.cap_usd + 1e-9:
             raise BudgetExceeded(
                 f"{endpoint}: est ${est_usd:.4f} would exceed cap ${self.cap_usd:.2f} "
                 f"(spent ${self.spent_usd:.4f})"
             )
+        self.pending += est_usd
 
     def record(self, endpoint, est_usd, status, ms, cost_headers=None, note=""):
+      with self.lock:
+        self.pending = max(0.0, self.pending - est_usd)
         billed = est_usd if 200 <= status < 300 else 0.0
         actual = None
         for k, v in (cost_headers or {}).items():
