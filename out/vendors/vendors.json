@@ -1,0 +1,656 @@
+[
+  {
+    "name": "Worklytics",
+    "domain": "worklytics.co",
+    "apollo_org_id": "55e9159bf3e5bb4907000211",
+    "verified": {
+      "industry": "information technology & services",
+      "employees": 15,
+      "linkedin_url": "http://www.linkedin.com/company/worklytics",
+      "hq": "New York, New York, United States",
+      "job_postings": {
+        "total": 0,
+        "unique_titles": 0,
+        "ai_total": 0,
+        "ai_non_engineering": 0,
+        "ai_non_engineering_titles": []
+      },
+      "decision_maker_titles": [],
+      "news_evidence": [
+        {
+          "title": "10 Best AI Adoption Analytics Platforms: Measure Impact",
+          "url": "https://work-management.org/analytics/best-ai-adoption-analytics-platforms",
+          "age": "2 weeks ago"
+        },
+        {
+          "title": "7 Tools to Monitor AI Usage at Work in 2026 (and Where They Fall Short) | Larridin",
+          "url": "https://larridin.com/blog/tools-to-monitor-ai-usage-at-work",
+          "age": "September 3, 2026"
+        },
+        {
+          "title": "Larridin vs Worklytics (2026): Which Measures AI ROI?",
+          "url": "https://larridin.com/compare/larridin-vs-worklytics/",
+          "age": "2 weeks ago"
+        },
+        {
+          "title": "AI is finally delivering productivity \u2014 for remote employees",
+          "url": "https://www.computerworld.com/article/4159817/ai-is-finally-delivering-productivity-for-remote-employees.html",
+          "age": "April 17, 2026"
+        },
+        {
+          "title": "7 Tools That Help Teams Monitor AI Usage at Work in 2026",
+          "url": "https://hubstaff.com/blog/tools-that-help-monitor-ai-usage-at-work/",
+          "age": "March 10, 2026"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T15:33:02+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T15:33:03+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T15:33:04+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T15:33:05+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 10,
+      "tier": "C",
+      "components": {
+        "non_software_industry": 0,
+        "scale": 0,
+        "ai_non_eng_hiring": 0,
+        "ai_any_hiring": 0,
+        "ai_leadership": 0,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields, not AIsa data. News = candidate evidence."
+    }
+  },
+  {
+    "name": "Larridin, Inc.",
+    "domain": "larridin.com",
+    "apollo_org_id": "672d33929c2ab002d2328d1c",
+    "verified": {
+      "industry": "information technology & services",
+      "employees": 26,
+      "linkedin_url": "http://www.linkedin.com/company/larridin",
+      "hq": "San Francisco, California, United States",
+      "job_postings": {
+        "total": 6,
+        "unique_titles": 6,
+        "ai_total": 1,
+        "ai_non_engineering": 0,
+        "ai_non_engineering_titles": []
+      },
+      "decision_maker_titles": [],
+      "news_evidence": [
+        {
+          "title": "Larridin Announces a New Collaboration with Google Cloud to Help Enterprises Measure and Maximize the Impact of AI",
+          "url": "https://finance.yahoo.com/technology/ai/articles/larridin-announces-collaboration-google-cloud-140000725.html",
+          "age": "September 30, 2026"
+        },
+        {
+          "title": "Trysignalbase",
+          "url": "https://trysignalbase.com/news/funding/rcoast-raises-945k-in-pre-seed-round",
+          "age": "5 days ago"
+        },
+        {
+          "title": "Larridin Launches Guide for Best AI Workflow Productivity Tools for Enterprises - The Tennessean",
+          "url": "https://tennessean.com/press-release/story/245250/larridin-launches-guide-for-best-ai-workflow-productivity-tools-for-enterprises",
+          "age": "October 7, 2026"
+        },
+        {
+          "title": "Larridin Launches Guide for Best AI Workflow Productivity Tools for Enterprises - Akron Beacon Journal - Press Releases",
+          "url": "https://www.beaconjournal.com/press-release/story/246395/larridin-launches-guide-for-best-ai-workflow-productivity-tools-for-enterprises/",
+          "age": "October 7, 2026"
+        },
+        {
+          "title": "Larridin Collaborates with Google Cloud to Measure AI Impact",
+          "url": "https://techintelpro.com/news/ai/enterprise-ai/larridin-collaborates-with-google-cloud-to-measure-ai-impact",
+          "age": "October 1, 2026"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T15:33:00+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T15:33:02+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T15:33:03+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T15:33:05+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 15,
+      "tier": "C",
+      "components": {
+        "non_software_industry": 0,
+        "scale": 0,
+        "ai_non_eng_hiring": 0,
+        "ai_any_hiring": 5,
+        "ai_leadership": 0,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields, not AIsa data. News = candidate evidence."
+    }
+  },
+  {
+    "name": "ActivTrak",
+    "domain": "activtrak.com",
+    "apollo_org_id": "54a1268b69702d8eeb251a00",
+    "verified": {
+      "industry": "information technology & services",
+      "employees": 150,
+      "linkedin_url": "http://www.linkedin.com/company/activtrak-com",
+      "hq": "Austin, Texas, United States",
+      "job_postings": {
+        "total": 1,
+        "unique_titles": 1,
+        "ai_total": 0,
+        "ai_non_engineering": 0,
+        "ai_non_engineering_titles": []
+      },
+      "decision_maker_titles": [
+        "Director, AI Transformation"
+      ],
+      "news_evidence": [
+        {
+          "title": "Mark Cuban to college students and young workers: Stop rebelling over concerns about AI accuracy or layoffs; remember that to have edge and more control, you need to \u2026 - The Times of India",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/mark-cuban-to-college-students-and-young-workers-stop-rebelling-over-concerns-about-ai-accuracy-or-layoffs-remember-that-to-have-edge-and-more-control-you-need-to-/articleshow/136343689.cms",
+          "age": "1 day ago"
+        },
+        {
+          "title": "Cuban Warns AI Resisters Face Longer Office Hours | Wisevoter",
+          "url": "https://wisevoter.com/world/us/2026/12/01/cuban-ai-resisters-stuck-office-workload",
+          "age": "1 day ago"
+        },
+        {
+          "title": "Mark Cuban Urges Young Workers to Embrace AI Skills",
+          "url": "https://limapagi.id/en/mark-cuban-young-workers-ai",
+          "age": "15 hours ago"
+        },
+        {
+          "title": "Mark Cuban Warns AI Could Reshape Programming and Accounting Jobs",
+          "url": "https://demokratis.co.id/en/cuban-ai-job-skills-warning",
+          "age": "15 hours ago"
+        },
+        {
+          "title": "Mark Cuban says AI hesitant workers will be \u2018stuck at the office\u2019 while tech-savvy peers get balance | Fortune",
+          "url": "https://fortune.com/2026/12/01/billionaire-mark-cuban-warns-workers-push-back-on-ai-stuck-at-the-office-tech-savvy-peers-more-work-life-balance",
+          "age": "1 day ago"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T15:33:00+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T15:33:02+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T15:33:03+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T15:33:05+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 30,
+      "tier": "C",
+      "components": {
+        "non_software_industry": 0,
+        "scale": 5,
+        "ai_non_eng_hiring": 0,
+        "ai_any_hiring": 0,
+        "ai_leadership": 15,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields, not AIsa data. News = candidate evidence."
+    }
+  },
+  {
+    "name": "Visier Inc.",
+    "domain": "visier.com",
+    "apollo_org_id": "54a1227369702da4251d3a03",
+    "verified": {
+      "industry": "information technology & services",
+      "employees": 530,
+      "linkedin_url": "http://www.linkedin.com/company/visier-analytics",
+      "hq": "Vancouver, British Columbia, Canada",
+      "job_postings": {
+        "total": 2,
+        "unique_titles": 2,
+        "ai_total": 0,
+        "ai_non_engineering": 0,
+        "ai_non_engineering_titles": []
+      },
+      "decision_maker_titles": [
+        "Chief People Officer",
+        "Director of Partner Success, Embedded Analytics & AI",
+        "GTM & Partnerships Director - Embedded Workforce AI, EMEA & APAC"
+      ],
+      "news_evidence": []
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T15:33:01+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T15:33:02+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T15:33:03+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T15:33:05+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 27,
+      "tier": "C",
+      "components": {
+        "non_software_industry": 0,
+        "scale": 12,
+        "ai_non_eng_hiring": 0,
+        "ai_any_hiring": 0,
+        "ai_leadership": 15,
+        "public_evidence": 0
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields, not AIsa data. News = candidate evidence."
+    }
+  },
+  {
+    "name": "Nudge Security",
+    "domain": "nudgesecurity.com",
+    "apollo_org_id": "624c6c2ab329c000dcda7756",
+    "verified": {
+      "industry": "computer & network security",
+      "employees": 55,
+      "linkedin_url": "http://www.linkedin.com/company/nudge-security",
+      "hq": "Austin, Texas, United States",
+      "job_postings": {
+        "total": 1,
+        "unique_titles": 1,
+        "ai_total": 0,
+        "ai_non_engineering": 0,
+        "ai_non_engineering_titles": []
+      },
+      "decision_maker_titles": [],
+      "news_evidence": [
+        {
+          "title": "AI Agent Security Governance: The Workforce Edge Risk Report",
+          "url": "https://efficientlyconnected.com/ai-agent-security-governance-workforce-edge",
+          "age": "20 hours ago"
+        },
+        {
+          "title": "AI agents inherit employee access, and nobody's watching how they use it - Help Net Security",
+          "url": "https://helpnetsecurity.com/2026/11/19/ai-agents-employee-credentials-nudge-security-report",
+          "age": "2 weeks ago"
+        },
+        {
+          "title": "More Than Half of Organizations Using AI Agents Run Them Across Multiple Platforms, Nudge Security Research Finds",
+          "url": "https://prnewswire.com/news-releases/more-than-half-of-organizations-using-ai-agents-run-them-across-multiple-platforms-nudge-security-research-finds-302940529.html",
+          "age": "2 weeks ago"
+        },
+        {
+          "title": "Nudge Security alternative: see what goes into AI tools",
+          "url": "https://jazz.security/dlp-explained/dlp-basics/nudge-security-alternative-for-ai-data-visibility",
+          "age": "4 weeks ago"
+        },
+        {
+          "title": "Nudge Security Unveils Adaptive Risk Management to Track How SaaS and AI Risk Changes as Usage Evolves After Approval | Morningstar",
+          "url": "https://morningstar.com/news/pr-newswire/20260930ne59584/nudge-security-unveils-adaptive-risk-management-to-track-how-saas-and-ai-risk-changes-as-usage-evolves-after-approval&gsessionid=jNTa04itEQJMQ6NIe9E2azw4koEDUwE2AtoCWmjbMZLocFX8tOTEfA",
+          "age": "September 30, 2026"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T15:33:02+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T15:33:03+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T15:33:04+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T15:33:05+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 15,
+      "tier": "C",
+      "components": {
+        "non_software_industry": 0,
+        "scale": 5,
+        "ai_non_eng_hiring": 0,
+        "ai_any_hiring": 0,
+        "ai_leadership": 0,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields, not AIsa data. News = candidate evidence."
+    }
+  },
+  {
+    "name": "Jellyfish",
+    "domain": "jellyfish.co",
+    "apollo_org_id": "5a9dc359a6da98d97e77ea0a",
+    "verified": {
+      "industry": "information technology & services",
+      "employees": 230,
+      "linkedin_url": "http://www.linkedin.com/company/jellyfish-co",
+      "hq": "Boston, Massachusetts, United States",
+      "job_postings": {
+        "total": 5,
+        "unique_titles": 5,
+        "ai_total": 0,
+        "ai_non_engineering": 0,
+        "ai_non_engineering_titles": []
+      },
+      "decision_maker_titles": [
+        "Chief People Officer",
+        "Director, AI Engineering & Data Science",
+        "Marketing Operations & AI Director"
+      ],
+      "news_evidence": []
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T15:33:06+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T15:33:07+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T15:33:08+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T15:33:09+00:00",
+        "status": "error"
+      }
+    ],
+    "inferred": {
+      "score": 27,
+      "tier": "C",
+      "components": {
+        "non_software_industry": 0,
+        "scale": 12,
+        "ai_non_eng_hiring": 0,
+        "ai_any_hiring": 0,
+        "ai_leadership": 15,
+        "public_evidence": 0
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields, not AIsa data. News = candidate evidence."
+    }
+  },
+  {
+    "name": "Insightful",
+    "domain": "insightful.io",
+    "apollo_org_id": "55f74381f3e5bb169400089d",
+    "verified": {
+      "industry": "information technology & services",
+      "employees": 150,
+      "linkedin_url": "http://www.linkedin.com/company/insightfulio",
+      "hq": "New York, New York, United States",
+      "job_postings": {
+        "total": 12,
+        "unique_titles": 11,
+        "ai_total": 0,
+        "ai_non_engineering": 0,
+        "ai_non_engineering_titles": []
+      },
+      "decision_maker_titles": [],
+      "news_evidence": []
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T15:33:06+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T15:33:07+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T15:33:08+00:00",
+        "status": "error"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T15:33:08+00:00",
+        "status": "error"
+      }
+    ],
+    "inferred": {
+      "score": 5,
+      "tier": "C",
+      "components": {
+        "non_software_industry": 0,
+        "scale": 5,
+        "ai_non_eng_hiring": 0,
+        "ai_any_hiring": 0,
+        "ai_leadership": 0,
+        "public_evidence": 0
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields, not AIsa data. News = candidate evidence."
+    }
+  },
+  {
+    "name": "Hubstaff",
+    "domain": "hubstaff.com",
+    "apollo_org_id": "54a11e8769702d88c4886501",
+    "verified": {
+      "industry": "information technology & services",
+      "employees": 150,
+      "linkedin_url": "http://www.linkedin.com/company/hubstaff",
+      "hq": "Indianapolis, Indiana, United States",
+      "job_postings": {
+        "total": 1,
+        "unique_titles": 1,
+        "ai_total": 0,
+        "ai_non_engineering": 0,
+        "ai_non_engineering_titles": []
+      },
+      "decision_maker_titles": [],
+      "news_evidence": []
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T15:33:06+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T15:33:07+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T15:33:08+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T15:33:09+00:00",
+        "status": "error"
+      }
+    ],
+    "inferred": {
+      "score": 5,
+      "tier": "C",
+      "components": {
+        "non_software_industry": 0,
+        "scale": 5,
+        "ai_non_eng_hiring": 0,
+        "ai_any_hiring": 0,
+        "ai_leadership": 0,
+        "public_evidence": 0
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields, not AIsa data. News = candidate evidence."
+    }
+  },
+  {
+    "name": "Nebuly",
+    "domain": "nebuly.com",
+    "apollo_org_id": "616224e5b5395900018fd225",
+    "verified": {
+      "industry": "information technology & services",
+      "employees": 25,
+      "linkedin_url": "http://www.linkedin.com/company/nebuly",
+      "hq": "New York, New York, United States",
+      "job_postings": {
+        "total": 15,
+        "unique_titles": 15,
+        "ai_total": 1,
+        "ai_non_engineering": 0,
+        "ai_non_engineering_titles": []
+      },
+      "decision_maker_titles": [],
+      "news_evidence": []
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T15:33:06+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T15:33:08+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T15:33:08+00:00",
+        "status": "error"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T15:33:09+00:00",
+        "status": "error"
+      }
+    ],
+    "inferred": {
+      "score": 5,
+      "tier": "C",
+      "components": {
+        "non_software_industry": 0,
+        "scale": 0,
+        "ai_non_eng_hiring": 0,
+        "ai_any_hiring": 5,
+        "ai_leadership": 0,
+        "public_evidence": 0
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields, not AIsa data. News = candidate evidence."
+    }
+  },
+  {
+    "name": "Axify",
+    "domain": "axify.io",
+    "apollo_org_id": "623defdeae1d5300fb3bdbb5",
+    "verified": {
+      "industry": "computer software",
+      "employees": 10,
+      "linkedin_url": "http://www.linkedin.com/company/axify",
+      "hq": "Quebec, Canada",
+      "job_postings": {
+        "total": 0,
+        "unique_titles": 0,
+        "ai_total": 0,
+        "ai_non_engineering": 0,
+        "ai_non_engineering_titles": []
+      },
+      "decision_maker_titles": [],
+      "news_evidence": []
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T15:33:07+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T15:33:08+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T15:33:09+00:00",
+        "status": "error"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T15:33:09+00:00",
+        "status": "error"
+      }
+    ],
+    "inferred": {
+      "score": 0,
+      "tier": "C",
+      "components": {
+        "non_software_industry": 0,
+        "scale": 0,
+        "ai_non_eng_hiring": 0,
+        "ai_any_hiring": 0,
+        "ai_leadership": 0,
+        "public_evidence": 0
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields, not AIsa data. News = candidate evidence."
+    }
+  }
+]

@@ -1,0 +1,270 @@
+{
+  "cap_usd": 2.6,
+  "spent_usd": 2.39,
+  "calls": [
+    {
+      "ts": "2026-12-02T15:32:28+00:00",
+      "endpoint": "dfs/llm_mentions/search_mentions/live",
+      "status": 200,
+      "ms": 1904,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.1,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "100000"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:32:28+00:00",
+      "endpoint": "dfs/llm_mentions/search_mentions/live",
+      "status": 200,
+      "ms": 2112,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.11,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "110000"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:32:28+00:00",
+      "endpoint": "dfs/llm_mentions/search_mentions/live",
+      "status": 200,
+      "ms": 2357,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.11,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "110000"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:32:28+00:00",
+      "endpoint": "dfs/llm_mentions/search_mentions/live",
+      "status": 200,
+      "ms": 2551,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.11,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "110000"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:32:29+00:00",
+      "endpoint": "dfs/llm_mentions/search_mentions/live",
+      "status": 200,
+      "ms": 2769,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.11,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "110000"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:32:30+00:00",
+      "endpoint": "dfs/llm_mentions/search_mentions/live",
+      "status": 200,
+      "ms": 2408,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.11,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "110000"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:32:30+00:00",
+      "endpoint": "dfs/llm_mentions/search_mentions/live",
+      "status": 200,
+      "ms": 2321,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.11,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "110000"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:32:30+00:00",
+      "endpoint": "dfs/llm_mentions/multi_target_metrics/live",
+      "status": 200,
+      "ms": 4565,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.11,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "110000"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:32:31+00:00",
+      "endpoint": "dfs/llm_mentions/search_mentions/live",
+      "status": 200,
+      "ms": 2569,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.11,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "110000"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:32:31+00:00",
+      "endpoint": "dfs/llm_mentions/search_mentions/live",
+      "status": 200,
+      "ms": 2266,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.11,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "110000"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:32:31+00:00",
+      "endpoint": "dfs/llm_mentions/search_mentions/live",
+      "status": 200,
+      "ms": 2710,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.11,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "110000"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:32:32+00:00",
+      "endpoint": "dfs/llm_mentions/search_mentions/live",
+      "status": 200,
+      "ms": 2238,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.1,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "100000"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:32:33+00:00",
+      "endpoint": "dfs/llm_mentions/search_mentions/live",
+      "status": 200,
+      "ms": 2589,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.11,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "110000"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:32:33+00:00",
+      "endpoint": "dfs/llm_mentions/search_mentions/live",
+      "status": 200,
+      "ms": 2359,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.1,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "100000"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:32:34+00:00",
+      "endpoint": "dfs/llm_mentions/multi_target_metrics/live",
+      "status": 200,
+      "ms": 3764,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.11,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "110000"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:32:35+00:00",
+      "endpoint": "dfs/llm_mentions/search_mentions/live",
+      "status": 200,
+      "ms": 4132,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.11,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "110000"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:32:36+00:00",
+      "endpoint": "dfs/llm_mentions/search_mentions/live",
+      "status": 200,
+      "ms": 5302,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.11,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "110000"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:32:37+00:00",
+      "endpoint": "dfs/llm_mentions/search_mentions/live",
+      "status": 200,
+      "ms": 4794,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.11,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "110000"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:32:38+00:00",
+      "endpoint": "dfs/llm_mentions/search_mentions/live",
+      "status": 200,
+      "ms": 5420,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.11,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "110000"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:32:40+00:00",
+      "endpoint": "dfs/llm_mentions/search_mentions/live",
+      "status": 200,
+      "ms": 6577,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.11,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "110000"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:32:40+00:00",
+      "endpoint": "dfs/llm_mentions/search_mentions/live",
+      "status": 200,
+      "ms": 4338,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.11,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "110000"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:32:41+00:00",
+      "endpoint": "dfs/llm_mentions/search_mentions/live",
+      "status": 200,
+      "ms": 6643,
+      "billed_est_usd": 0.101,
+      "actual_usd": 0.11,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "110000"
+      },
+      "note": ""
+    }
+  ]
+}

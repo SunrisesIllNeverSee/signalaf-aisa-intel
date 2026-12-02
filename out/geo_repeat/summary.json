@@ -1,0 +1,115 @@
+{
+  "answers": 42,
+  "failed": 38,
+  "answers_mentioning_sigrank_or_signalaf": 1,
+  "mentions_by_engine": {
+    "chat_gpt": 0,
+    "claude": 0,
+    "gemini": 0,
+    "perplexity": 1
+  },
+  "top_cited_domains": [
+    [
+      "worklytics.co",
+      8
+    ],
+    [
+      "larridin.com",
+      5
+    ],
+    [
+      "learn.microsoft.com",
+      3
+    ],
+    [
+      "onemodel.co",
+      3
+    ],
+    [
+      "servicenow.com",
+      3
+    ],
+    [
+      "insightful.io",
+      3
+    ],
+    [
+      "vertexaisearch.cloud.google.com",
+      2
+    ],
+    [
+      "nebuly.com",
+      2
+    ],
+    [
+      "zapier.com",
+      2
+    ],
+    [
+      "mckinsey.com",
+      2
+    ],
+    [
+      "activtrak.com",
+      2
+    ],
+    [
+      "fortune.com",
+      2
+    ],
+    [
+      "skillpanel.com",
+      2
+    ],
+    [
+      "arxiv.org",
+      2
+    ],
+    [
+      "clickup.com",
+      2
+    ],
+    [
+      "nightfall.ai",
+      2
+    ],
+    [
+      "getmaxim.ai",
+      2
+    ],
+    [
+      "nudgesecurity.com",
+      2
+    ],
+    [
+      "venn.com",
+      2
+    ],
+    [
+      "aisa.to",
+      2
+    ],
+    [
+      "atlassian.com",
+      2
+    ],
+    [
+      "pressw.ai",
+      2
+    ],
+    [
+      "gowindmill.com",
+      2
+    ],
+    [
+      "anthropic.com",
+      2
+    ],
+    [
+      "knowledge.workspace.google.com",
+      1
+    ]
+  ],
+  "spent_usd": 0.4107,
+  "elapsed_s": 97.6
+}

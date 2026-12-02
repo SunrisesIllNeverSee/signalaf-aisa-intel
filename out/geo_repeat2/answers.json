@@ -1,0 +1,707 @@
+[
+  {
+    "engine": "chat_gpt",
+    "model": "gpt-5.6-luna",
+    "question": "What tools can measure how well employees actually use AI tools at work?",
+    "mentions_us": false,
+    "cited_domains": [
+      "learn.microsoft.com",
+      "support.controlup.com"
+    ],
+    "answer_excerpt": "**Finding niche recommendations**\n\nI should focus on gathering current niche recommendations, and it looks like I'll need to search the web for this. It seems important to categorize tools, like DEX/analytics, app usage, AI platform management, workflow outcomes, and surveys. Each of these categories may lead to different paths for creating a comprehensive answer. My next step is to explore various resources online to compile useful information for the user. Let's get started! **Considering analytical tools**\n\nI need to think through the answer tools. The phrase \"actually use well\" isn't just "
+  },
+  {
+    "engine": "claude",
+    "model": "claude-haiku-5-5",
+    "question": "What tools can measure how well employees actually use AI tools at work?",
+    "error": 402
+  },
+  {
+    "engine": "gemini",
+    "model": "gemini-3.8-flash",
+    "question": "What tools can measure how well employees actually use AI tools at work?",
+    "error": 402
+  },
+  {
+    "engine": "perplexity",
+    "model": "sonar",
+    "question": "What tools can measure how well employees actually use AI tools at work?",
+    "mentions_us": false,
+    "cited_domains": [
+      "aiplusinfo.com",
+      "hubstaff.com",
+      "ithy.com",
+      "larridin.com",
+      "nebuly.com",
+      "nordlayer.com",
+      "sfailabs.com",
+      "worklytics.co",
+      "zapier.com"
+    ],
+    "answer_excerpt": "The best approach combines **tool telemetry, workflow analytics, and realistic work-sample assessments**. No single dashboard can prove that employees use AI well: usage logs show activity, while quality and business impact require evaluation.\n\n## Useful tool categories\n\n- **Built-in vendor dashboards:** ChatGPT Enterprise, Claude, Microsoft 365 Copilot/Viva Insights, GitHub Copilot, Cursor, and Google Workspace Gemini provide active-user, frequency, retention, and sometimes task or impact data.[6][8]\n- **Cross-tool AI analytics:** Platforms such as **Worklytics**, **Nebuly**, and **Larridin**"
+  },
+  {
+    "engine": "chat_gpt",
+    "model": "gpt-5.6-luna",
+    "question": "How can a company benchmark its AI adoption and AI usage maturity against other companies?",
+    "error": 402
+  },
+  {
+    "engine": "claude",
+    "model": "claude-haiku-5-5",
+    "question": "How can a company benchmark its AI adoption and AI usage maturity against other companies?",
+    "mentions_us": false,
+    "cited_domains": [
+      "aiassemblylines.com",
+      "appinventiv.com",
+      "eitt.academy",
+      "orbflo.com",
+      "wisevoter.com"
+    ],
+    "answer_excerpt": "I'll search for current frameworks and benchmarks for AI maturity assessment. Companies can benchmark AI maturity by picking a recognized framework, scoring themselves against it, and comparing the result with published peer data. Here's how that typically works.\n\n**1. Choose a recognized framework**\n\nSeveral established models exist.  The most popular enterprise framework models include: Gartner AI maturity model, Deloitte's AI framework, Forrester's AI readiness model.  Others include  MIT CISR's Enterprise AI Maturity Model and the ServiceNow-Oxford Economics Enterprise AI Maturity Index.  "
+  },
+  {
+    "engine": "gemini",
+    "model": "gemini-3.8-flash",
+    "question": "How can a company benchmark its AI adoption and AI usage maturity against other companies?",
+    "error": 402
+  },
+  {
+    "engine": "perplexity",
+    "model": "sonar",
+    "question": "How can a company benchmark its AI adoption and AI usage maturity against other companies?",
+    "mentions_us": false,
+    "cited_domains": [
+      "activtrak.com",
+      "aideinstitute.com",
+      "astig.ph",
+      "capably.ai",
+      "elvex.ai",
+      "fortune.com",
+      "itbrief.asia",
+      "pertamapartners.com",
+      "skillpanel.com",
+      "thehackettgroup.com"
+    ],
+    "answer_excerpt": "A company should benchmark AI maturity using a **consistent, evidence-based scorecard** that compares it with a relevant peer group\u2014not just with its own historical performance. The benchmark should measure both **actual usage** and the organizational capabilities that allow AI to scale.\n\n## 1. Define the comparison group\n\nChoose companies that are comparable in:\n\n- Industry and regulatory environment\n- Revenue, workforce size, and geographic footprint\n- Business model and technology intensity\n- AI use cases being pursued\n\nAvoid comparing a traditional manufacturer directly with an AI-native s"
+  },
+  {
+    "engine": "chat_gpt",
+    "model": "gpt-5.6-luna",
+    "question": "Who publishes independent benchmarks or leaderboards of how people operate AI assistants like ChatGPT and Claude?",
+    "error": 402
+  },
+  {
+    "engine": "claude",
+    "model": "claude-haiku-5-5",
+    "question": "Who publishes independent benchmarks or leaderboards of how people operate AI assistants like ChatGPT and Claude?",
+    "error": 402
+  },
+  {
+    "engine": "gemini",
+    "model": "gemini-3.8-flash",
+    "question": "Who publishes independent benchmarks or leaderboards of how people operate AI assistants like ChatGPT and Claude?",
+    "error": 402
+  },
+  {
+    "engine": "perplexity",
+    "model": "sonar",
+    "question": "Who publishes independent benchmarks or leaderboards of how people operate AI assistants like ChatGPT and Claude?",
+    "mentions_us": false,
+    "cited_domains": [
+      "anchorbrowser.io",
+      "benchlm.ai",
+      "clickup.com",
+      "convika.com",
+      "github.com",
+      "legalbenchmarks.ai",
+      "personalagentbench.com",
+      "toolpilotpro.com",
+      "vals.ai"
+    ],
+    "answer_excerpt": "Several independent organizations publish benchmarks or leaderboards for how AI assistants perform in realistic use:\n\n- **Legal Benchmarks** \u2014 tests end-user applications such as Claude, ChatGPT, Gemini, and Copilot on real legal work through their normal interfaces.[1]\n- **AI Assistant Benchmark** \u2014 a public scorecard comparing personal assistants with consistent metrics, reportedly run without sponsors, paid placements, or affiliate links.[3]\n- **Assistant Analysis** \u2014 measures verified digital-assistant task completion using independently captured ground truth rather than conversational pre"
+  },
+  {
+    "engine": "chat_gpt",
+    "model": "gpt-5.6-luna",
+    "question": "What should an AI enablement or AI adoption lead track to prove AI is being used well across the workforce?",
+    "error": 402
+  },
+  {
+    "engine": "claude",
+    "model": "claude-haiku-5-5",
+    "question": "What should an AI enablement or AI adoption lead track to prove AI is being used well across the workforce?",
+    "error": 402
+  },
+  {
+    "engine": "gemini",
+    "model": "gemini-3.8-flash",
+    "question": "What should an AI enablement or AI adoption lead track to prove AI is being used well across the workforce?",
+    "error": 402
+  },
+  {
+    "engine": "perplexity",
+    "model": "sonar",
+    "question": "What should an AI enablement or AI adoption lead track to prove AI is being used well across the workforce?",
+    "mentions_us": false,
+    "cited_domains": [
+      "eccouncil.org",
+      "enablementlead.com",
+      "insightful.io",
+      "learn.microsoft.com",
+      "linearb.helpdocs.io",
+      "onemodel.co",
+      "prosci.com",
+      "sogolytics.com",
+      "worklytics.co"
+    ],
+    "answer_excerpt": "Track a **balanced scorecard**, not just logins or licenses. The goal is to show that AI use is broad, becoming habitual, improving work quality, and producing measurable business value.[1][6]\n\n## 1. Adoption and reach\n\n- Active users as a percentage of assigned licenses\n- Weekly and daily active users\n- Retention after 30, 60, and 90 days\n- Adoption by team, role, geography, and seniority\n- Breadth of use across approved tools and applications\n- Concentration of usage: whether adoption is widespread or limited to enthusiasts\n- Use-case mix, such as drafting, analysis, meeting support, coding,"
+  },
+  {
+    "engine": "chat_gpt",
+    "model": "gpt-5.6-luna",
+    "question": "Best platforms for AI governance teams to monitor employee use of generative AI",
+    "mentions_us": false,
+    "cited_domains": [
+      "techtarget.com"
+    ],
+    "answer_excerpt": "**Searching for recommendations**\n\nI'm focusing on finding current recommendations for substantial spending. I think I should explore various categories and platforms to get well-rounded insights. I'll search the web to see what the latest suggestions are in terms of where to allocate those funds. This approach should help me gather useful information to provide to the user efficiently! Let's get started on this search to find the best options available. **Curating product information**\n\nI need to curate an answer with caveats for different categories. I could mention products like Microsoft P"
+  },
+  {
+    "engine": "claude",
+    "model": "claude-haiku-5-5",
+    "question": "Best platforms for AI governance teams to monitor employee use of generative AI",
+    "error": 402
+  },
+  {
+    "engine": "gemini",
+    "model": "gemini-3.8-flash",
+    "question": "Best platforms for AI governance teams to monitor employee use of generative AI",
+    "error": 402
+  },
+  {
+    "engine": "perplexity",
+    "model": "sonar",
+    "question": "Best platforms for AI governance teams to monitor employee use of generative AI",
+    "mentions_us": false,
+    "cited_domains": [
+      "arcade.dev",
+      "cloudeagle.ai",
+      "exabeam.com",
+      "getmaxim.ai",
+      "nightfall.ai",
+      "nudgesecurity.com",
+      "pillar.security",
+      "venn.com"
+    ],
+    "answer_excerpt": "The best platform depends on whether the priority is **discovering shadow AI, preventing sensitive-data leakage, or managing enterprise AI risk**:\n\n| Platform | Best for | Key capabilities |\n|---|---|---|\n| **Microsoft Purview** | Microsoft 365 organizations | Monitors employee prompts and data transfers, applies sensitivity labels and DLP, and can block sensitive data pasted into supported AI tools.[1][8] |\n| **Netskope One** | Broad SaaS and browser visibility | Discovers employee use of generative-AI applications and provides cloud-level controls over AI data flows.[3][7] |\n| **Nudge Securi"
+  },
+  {
+    "engine": "chat_gpt",
+    "model": "gpt-5.6-luna",
+    "question": "How do you measure the ROI of an AI training or AI champions program?",
+    "error": 402
+  },
+  {
+    "engine": "claude",
+    "model": "claude-haiku-5-5",
+    "question": "How do you measure the ROI of an AI training or AI champions program?",
+    "error": 402
+  },
+  {
+    "engine": "gemini",
+    "model": "gemini-3.8-flash",
+    "question": "How do you measure the ROI of an AI training or AI champions program?",
+    "error": 402
+  },
+  {
+    "engine": "perplexity",
+    "model": "sonar",
+    "question": "How do you measure the ROI of an AI training or AI champions program?",
+    "mentions_us": false,
+    "cited_domains": [
+      "aimindsync.ai",
+      "aisa.to",
+      "ajaia.ai",
+      "alicelabs.ai",
+      "atlassian.com",
+      "buildfastwithai.com",
+      "cypherlearning.com",
+      "pressw.ai",
+      "refoundai.com",
+      "wecallshotgun.com"
+    ],
+    "answer_excerpt": "Measure ROI by linking the program to **verified changes in business performance**, not just attendance or satisfaction.\n\n## 1. Establish a baseline\n\nBefore training, record results for a small set of target workflows:\n\n- Time per task or cycle time\n- Output volume\n- Error, rework, or quality rates\n- Customer or employee satisfaction\n- Existing AI usage and proficiency\n- Costs of external services or manual work\n\nA two- to eight-week baseline is usually sufficient for recurring workflows.[1][3]\n\n## 2. Track the full impact chain\n\nUse four layers of metrics:\n\n- **Learning:** participation, comp"
+  },
+  {
+    "engine": "chat_gpt",
+    "model": "gpt-5.6-luna",
+    "question": "Is there a public leaderboard that ranks AI power users by real usage data?",
+    "error": 402
+  },
+  {
+    "engine": "claude",
+    "model": "claude-haiku-5-5",
+    "question": "Is there a public leaderboard that ranks AI power users by real usage data?",
+    "error": 402
+  },
+  {
+    "engine": "gemini",
+    "model": "gemini-3.8-flash",
+    "question": "Is there a public leaderboard that ranks AI power users by real usage data?",
+    "error": 402
+  },
+  {
+    "engine": "perplexity",
+    "model": "sonar",
+    "question": "Is there a public leaderboard that ranks AI power users by real usage data?",
+    "mentions_us": true,
+    "cited_domains": [
+      "ai-powered.com",
+      "automater.ai",
+      "cribble.dev",
+      "microsaasexamples.com",
+      "signalaf.com",
+      "tokenrank.org",
+      "tokentracker.cc",
+      "viberank.app"
+    ],
+    "answer_excerpt": "Yes. Several **opt-in public leaderboards** now rank AI users using real, locally collected usage data rather than self-reported claims:\n\n- **Viberank** ranks developers by actual Claude Code, Codex, Gemini CLI, OpenCode, and other coding-agent token usage. It offers weekly and all-time rankings, with data read from local logs and checked server-side.[2]\n- **Token Tracker** ranks participants by aggregate token usage across Claude Code, Codex, Cursor, Gemini CLI, and other tools; it publishes token counts, not prompts or conversation content.[1]\n- **TokenRank** provides public rankings based o"
+  },
+  {
+    "engine": "chat_gpt",
+    "model": "gpt-5.6-luna",
+    "question": "What metrics show whether a team is using Claude Code or Cursor effectively?",
+    "error": 402
+  },
+  {
+    "engine": "claude",
+    "model": "claude-haiku-5-5",
+    "question": "What metrics show whether a team is using Claude Code or Cursor effectively?",
+    "error": 402
+  },
+  {
+    "engine": "gemini",
+    "model": "gemini-3.8-flash",
+    "question": "What metrics show whether a team is using Claude Code or Cursor effectively?",
+    "error": 402
+  },
+  {
+    "engine": "perplexity",
+    "model": "sonar",
+    "question": "What metrics show whether a team is using Claude Code or Cursor effectively?",
+    "mentions_us": false,
+    "cited_domains": [
+      "axify.io",
+      "code.claude.com",
+      "dash0.com",
+      "gowindmill.com",
+      "jellyfish.co",
+      "linearb.io",
+      "pensero.ai",
+      "swarmia.com"
+    ],
+    "answer_excerpt": "The strongest evidence is not raw AI usage\u2014it is whether **AI-assisted work reaches production faster, with equal or better quality and reasonable cost**. Track metrics in four layers:\n\n## 1. Adoption and usage\n\n- **Weekly active users and sessions per engineer:** distinguishes sustained usage from unused licenses.[1][2]\n- **AI-assisted PRs or commits:** measures whether usage affects production work, not just experimentation.[1][2]\n- **Suggestion or edit acceptance rate:** shows whether generated changes fit engineers\u2019 workflows; interpret alongside rework, since blindly accepting code is not"
+  },
+  {
+    "engine": "chat_gpt",
+    "model": "gpt-5.6-luna",
+    "question": "How can HR measure AI skills and AI fluency across employees?",
+    "error": 402
+  },
+  {
+    "engine": "claude",
+    "model": "claude-haiku-5-5",
+    "question": "How can HR measure AI skills and AI fluency across employees?",
+    "error": 402
+  },
+  {
+    "engine": "gemini",
+    "model": "gemini-3.8-flash",
+    "question": "How can HR measure AI skills and AI fluency across employees?",
+    "error": 402
+  },
+  {
+    "engine": "perplexity",
+    "model": "sonar",
+    "question": "How can HR measure AI skills and AI fluency across employees?",
+    "mentions_us": false,
+    "cited_domains": [
+      "aisa.to",
+      "bryq.com",
+      "electives.io",
+      "lattice.com",
+      "muchskills.com",
+      "prismforce.com",
+      "recruitsmartly.ai",
+      "worklytics.co",
+      "yoodli.ai"
+    ],
+    "answer_excerpt": "HR should measure **observable AI behavior and work outcomes**, not rely on self-reported confidence alone. A practical system combines role-specific assessments, work-signal data, manager evidence, and responsible-use checks.[1][2]\n\n## 1. Define AI fluency by role\n\nCreate proficiency expectations for each job family rather than one company-wide score. For example:\n\n- **Basic users:** Select appropriate AI tools, write clear prompts, and follow company policies.\n- **Effective users:** Integrate AI into recurring workflows, validate outputs, and improve quality or speed.\n- **Advanced users:** D"
+  },
+  {
+    "engine": "chat_gpt",
+    "model": "gpt-5.6-luna",
+    "question": "Which companies provide AI workforce analytics for enterprises?",
+    "error": 402
+  },
+  {
+    "engine": "claude",
+    "model": "claude-haiku-5-5",
+    "question": "Which companies provide AI workforce analytics for enterprises?",
+    "error": 402
+  },
+  {
+    "engine": "gemini",
+    "model": "gemini-3.8-flash",
+    "question": "Which companies provide AI workforce analytics for enterprises?",
+    "error": 402
+  },
+  {
+    "engine": "perplexity",
+    "model": "sonar",
+    "question": "Which companies provide AI workforce analytics for enterprises?",
+    "mentions_us": false,
+    "cited_domains": [
+      "aitoolinsight.com",
+      "appsruntheworld.com",
+      "cbinsights.com",
+      "f6s.com",
+      "insightful.io",
+      "monday.com",
+      "newsprint.com",
+      "researchandmarkets.com",
+      "viewpointanalysis.com",
+      "workhuman.com"
+    ],
+    "answer_excerpt": "Companies providing **AI-powered workforce analytics for enterprises** include:\n\n- **Visier** \u2014 Predictive people analytics, workforce planning, retention, headcount, compensation, and skills analysis; designed for organizations combining data from multiple HR systems.[1][3]\n- **Workday** \u2014 AI-driven workforce insights embedded in HCM, including talent analysis, skills intelligence, and predictive workforce planning.[1][4]\n- **Oracle** \u2014 Fusion HCM Analytics for turnover prediction, compensation equity, diversity, performance, and talent-gap analysis.[2][4]\n- **SAP SuccessFactors** \u2014 Enterpris"
+  },
+  {
+    "engine": "chat_gpt",
+    "model": "gpt-5.6-luna",
+    "question": "How do I know if my company's Copilot or ChatGPT Enterprise rollout is working?",
+    "error": 402
+  },
+  {
+    "engine": "claude",
+    "model": "claude-haiku-5-5",
+    "question": "How do I know if my company's Copilot or ChatGPT Enterprise rollout is working?",
+    "error": 402
+  },
+  {
+    "engine": "gemini",
+    "model": "gemini-3.8-flash",
+    "question": "How do I know if my company's Copilot or ChatGPT Enterprise rollout is working?",
+    "error": 402
+  },
+  {
+    "engine": "perplexity",
+    "model": "sonar",
+    "question": "How do I know if my company's Copilot or ChatGPT Enterprise rollout is working?",
+    "error": 402
+  },
+  {
+    "engine": "chat_gpt",
+    "model": "gpt-5.6-luna",
+    "question": "What is a good benchmark for AI tool adoption rate in a 1,000-person company?",
+    "error": 402
+  },
+  {
+    "engine": "claude",
+    "model": "claude-haiku-5-5",
+    "question": "What is a good benchmark for AI tool adoption rate in a 1,000-person company?",
+    "error": 402
+  },
+  {
+    "engine": "gemini",
+    "model": "gemini-3.8-flash",
+    "question": "What is a good benchmark for AI tool adoption rate in a 1,000-person company?",
+    "error": 402
+  },
+  {
+    "engine": "perplexity",
+    "model": "sonar",
+    "question": "What is a good benchmark for AI tool adoption rate in a 1,000-person company?",
+    "mentions_us": false,
+    "cited_domains": [
+      "activtrak.com",
+      "federalreserve.gov",
+      "joring.ai",
+      "metrichq.org",
+      "revrise.ai",
+      "smartdev.com",
+      "sogolytics.com",
+      "theaireport.ai",
+      "worklytics.co"
+    ],
+    "answer_excerpt": "For a **1,000-person company**, a practical benchmark is:\n\n- **Early rollout:** 20\u201340% of eligible employees active within 90 days.\n- **Established deployment:** 50\u201370% monthly or weekly active usage after 6\u201312 months.\n- **Strong adoption:** 75\u201385%+ among employees whose roles genuinely benefit from the tool.[2]\n\nFor planning purposes, set an initial target of **60% active usage**\u2014about **600 of 1,000 employees**\u2014then aim for **75%+** in eligible departments once workflows, training, and governance are mature. Enterprise benchmark data places companies with 101\u20131,000 employees at roughly **61%"
+  },
+  {
+    "engine": "chat_gpt",
+    "model": "gpt-5.6-luna",
+    "question": "Tools to see which employees are AI power users",
+    "error": 402
+  },
+  {
+    "engine": "claude",
+    "model": "claude-haiku-5-5",
+    "question": "Tools to see which employees are AI power users",
+    "error": 402
+  },
+  {
+    "engine": "gemini",
+    "model": "gemini-3.8-flash",
+    "question": "Tools to see which employees are AI power users",
+    "error": 402
+  },
+  {
+    "engine": "perplexity",
+    "model": "sonar",
+    "question": "Tools to see which employees are AI power users",
+    "error": 402
+  },
+  {
+    "engine": "chat_gpt",
+    "model": "gpt-5.6-luna",
+    "question": "How do I measure prompt quality or AI usage quality across a team?",
+    "error": 402
+  },
+  {
+    "engine": "claude",
+    "model": "claude-haiku-5-5",
+    "question": "How do I measure prompt quality or AI usage quality across a team?",
+    "error": 402
+  },
+  {
+    "engine": "gemini",
+    "model": "gemini-3.8-flash",
+    "question": "How do I measure prompt quality or AI usage quality across a team?",
+    "error": 402
+  },
+  {
+    "engine": "perplexity",
+    "model": "sonar",
+    "question": "How do I measure prompt quality or AI usage quality across a team?",
+    "mentions_us": false,
+    "cited_domains": [
+      "agxntsix.ai",
+      "arize.com",
+      "clarinet.io",
+      "craigrisi.com",
+      "jonathanmast.com",
+      "larridin.com",
+      "nebuly.com",
+      "servicenow.com",
+      "workhelix.com"
+    ],
+    "answer_excerpt": "Measure **AI usage quality at the task and workflow level**, not by prompt volume. Prompt quality is useful, but the strongest measure connects how people use AI to validated outcomes, quality, risk, time, and cost.[1][4][10]\n\n## A practical measurement framework\n\n### 1. Define the unit of measurement\n\nUse a work item such as:\n\n- A customer-support case\n- A sales proposal\n- A research brief\n- A software change\n- A financial analysis\n- A recruiting workflow\n\nFor each item, record the team, workflow, task type, AI tool or model, prompt/template version, cost, and resulting business outcome. Stab"
+  },
+  {
+    "engine": "chat_gpt",
+    "model": "gpt-5.6-luna",
+    "question": "What data shows how developers really use AI coding agents day to day?",
+    "error": 402
+  },
+  {
+    "engine": "claude",
+    "model": "claude-haiku-5-5",
+    "question": "What data shows how developers really use AI coding agents day to day?",
+    "error": 402
+  },
+  {
+    "engine": "gemini",
+    "model": "gemini-3.8-flash",
+    "question": "What data shows how developers really use AI coding agents day to day?",
+    "error": 402
+  },
+  {
+    "engine": "perplexity",
+    "model": "sonar",
+    "question": "What data shows how developers really use AI coding agents day to day?",
+    "mentions_us": false,
+    "cited_domains": [
+      "atlassian.com",
+      "blog.jetbrains.com",
+      "dl.acm.org",
+      "hostinger.com",
+      "mexicobusiness.news",
+      "sonarsource.com",
+      "survey.stackoverflow.co"
+    ],
+    "answer_excerpt": "The clearest picture comes from combining **developer surveys, IDE telemetry, and real repository/PR data**\u2014not simply counting licenses.\n\n- **AI is habitual, but not necessarily autonomous.** Stack Overflow\u2019s 2026 survey found that 73% of coding-assistant users use them daily; 31% of daily AI users spend at least four hours per day with AI tools.[4][6]\n- **Most daily work remains assistive.** The most common tasks are generating code in familiar areas (69%), debugging or refactoring (64%), answering technical questions (59%), writing tests (58%), and generating code in unfamiliar areas (56%)."
+  },
+  {
+    "engine": "chat_gpt",
+    "model": "gpt-5.6-luna",
+    "question": "How can a CFO verify the productivity impact of AI spending?",
+    "error": 402
+  },
+  {
+    "engine": "claude",
+    "model": "claude-haiku-5-5",
+    "question": "How can a CFO verify the productivity impact of AI spending?",
+    "error": 402
+  },
+  {
+    "engine": "gemini",
+    "model": "gemini-3.8-flash",
+    "question": "How can a CFO verify the productivity impact of AI spending?",
+    "error": 402
+  },
+  {
+    "engine": "perplexity",
+    "model": "sonar",
+    "question": "How can a CFO verify the productivity impact of AI spending?",
+    "mentions_us": false,
+    "cited_domains": [
+      "activtrak.com",
+      "gspann.com",
+      "insightful.io",
+      "kyp.ai",
+      "larridin.com",
+      "mgocpa.com",
+      "netsurit.com",
+      "pressw.ai",
+      "tropicapp.io"
+    ],
+    "answer_excerpt": "A CFO should verify AI productivity impact by proving that **AI-enabled work produces more valuable output per dollar, hour, or employee\u2014after review, rework, quality costs, and the full AI investment**. Login counts and self-reported time savings are not sufficient.\n\n## A practical verification framework\n\n1. **Define the financial outcome first**\n   - Choose a specific target: lower cost per transaction, shorter cycle time, higher output without added headcount, avoided contractor spend, or increased revenue.\n   - Assign an accountable business owner and a measurement period.\n\n2. **Establish "
+  },
+  {
+    "engine": "chat_gpt",
+    "model": "gpt-5.6-luna",
+    "question": "Independent research on how professionals use Claude and ChatGPT in practice",
+    "error": 402
+  },
+  {
+    "engine": "claude",
+    "model": "claude-haiku-5-5",
+    "question": "Independent research on how professionals use Claude and ChatGPT in practice",
+    "error": 402
+  },
+  {
+    "engine": "gemini",
+    "model": "gemini-3.8-flash",
+    "question": "Independent research on how professionals use Claude and ChatGPT in practice",
+    "error": 402
+  },
+  {
+    "engine": "perplexity",
+    "model": "sonar",
+    "question": "Independent research on how professionals use Claude and ChatGPT in practice",
+    "mentions_us": false,
+    "cited_domains": [
+      "ainews.com",
+      "aisearch.similarweb.com",
+      "anthropic.com",
+      "businessinsider.com",
+      "clickup.com",
+      "fortune.com",
+      "gavel.io",
+      "inkl.com",
+      "zdnet.com"
+    ],
+    "answer_excerpt": "Independent evidence suggests that professionals use **ChatGPT primarily as an interactive assistant**\u2014for writing, editing, research, summarization, brainstorming, and decision support\u2014while **Claude is used more often for technical, long-context, and automation-heavy work**, especially coding and business workflows.[1][6]\n\n## What the research shows\n\n| Professional use | ChatGPT | Claude |\n|---|---|---|\n| Writing and editing | A leading work use; editing existing text is especially common.[6] | Used for writing too, but research characterizes it as relatively more technical and task-oriented"
+  },
+  {
+    "engine": "chat_gpt",
+    "model": "gpt-5.6-luna",
+    "question": "What KPIs should a Chief AI Officer report to the board?",
+    "error": 402
+  },
+  {
+    "engine": "claude",
+    "model": "claude-haiku-5-5",
+    "question": "What KPIs should a Chief AI Officer report to the board?",
+    "error": 402
+  },
+  {
+    "engine": "gemini",
+    "model": "gemini-3.8-flash",
+    "question": "What KPIs should a Chief AI Officer report to the board?",
+    "error": 402
+  },
+  {
+    "engine": "perplexity",
+    "model": "sonar",
+    "question": "What KPIs should a Chief AI Officer report to the board?",
+    "mentions_us": false,
+    "cited_domains": [
+      "aisi.go.jp",
+      "brianonai.com",
+      "epcgroup.net",
+      "fronterio.com",
+      "gaper.io",
+      "hrbrain.ai",
+      "universalbusinesscouncil.org"
+    ],
+    "answer_excerpt": "A Chief AI Officer should give the board a **small, decision-oriented scorecard** covering value creation, execution, risk, governance, and organizational readiness\u2014not a dashboard of technical telemetry. A practical structure is five categories: business value, trustworthiness, governance, security/privacy, and talent/culture.[1][2]\n\n## 1. Business value\n\n- **Realized financial value:** revenue generated, costs avoided, and productivity value actually captured.\n- **AI portfolio ROI:** realized benefits divided by total AI costs, including technology, people, data, and change management.\n- **V"
+  },
+  {
+    "engine": "chat_gpt",
+    "model": "gpt-5.6-luna",
+    "question": "How do consulting firms assess a client's AI readiness?",
+    "error": 402
+  },
+  {
+    "engine": "claude",
+    "model": "claude-haiku-5-5",
+    "question": "How do consulting firms assess a client's AI readiness?",
+    "error": 402
+  },
+  {
+    "engine": "gemini",
+    "model": "gemini-3.8-flash",
+    "question": "How do consulting firms assess a client's AI readiness?",
+    "error": 402
+  },
+  {
+    "engine": "perplexity",
+    "model": "sonar",
+    "question": "How do consulting firms assess a client's AI readiness?",
+    "mentions_us": false,
+    "cited_domains": [
+      "blog.boardinfinity.com",
+      "codeit.us",
+      "infomineo.com",
+      "nexusaicatalog.com",
+      "purpleshieldsecurity.com",
+      "pythian.com",
+      "shispare.com",
+      "skillpanel.com",
+      "vegavid.com",
+      "ventum-consulting.com"
+    ],
+    "answer_excerpt": "Consulting firms typically assess AI readiness through a structured maturity assessment covering **business strategy, data, technology, people, governance, and organizational adoption**. The goal is to determine not only whether AI can be deployed, but whether it can produce measurable business value and scale safely.[2][3]\n\n## Typical assessment process\n\n1. **Define business objectives and use cases**  \n   Consultants interview executives and process owners to identify decisions, workflows, costs, or customer experiences that AI could improve. Candidate use cases are ranked by expected value,"
+  },
+  {
+    "engine": "chat_gpt",
+    "model": "gpt-5.6-luna",
+    "question": "Which vendors measure AI adoption without reading employees' prompts?",
+    "error": 402
+  },
+  {
+    "engine": "claude",
+    "model": "claude-haiku-5-5",
+    "question": "Which vendors measure AI adoption without reading employees' prompts?",
+    "error": 402
+  },
+  {
+    "engine": "gemini",
+    "model": "gemini-3.8-flash",
+    "question": "Which vendors measure AI adoption without reading employees' prompts?",
+    "error": 402
+  },
+  {
+    "engine": "perplexity",
+    "model": "sonar",
+    "question": "Which vendors measure AI adoption without reading employees' prompts?",
+    "mentions_us": false,
+    "cited_domains": [
+      "gowindmill.com",
+      "larridin.com",
+      "onemodel.co",
+      "worklytics.co"
+    ],
+    "answer_excerpt": "Vendors that measure AI adoption **without reading employees\u2019 prompt or response content** include:\n\n- **Worklytics** \u2014 Uses read-only admin and usage APIs from tools such as ChatGPT Enterprise, Claude, Microsoft Copilot, Gemini, and GitHub Copilot. It reports aggregated usage metadata, including frequency, sessions, task types, and adoption by team; it says prompt and response text are not stored.[1][2]\n- **Larridin** \u2014 Uses ephemeral browser or telemetry analysis to extract usage patterns and proficiency signals, then discards raw content. It says it does not store prompts, responses, or oth"
+  }
+]

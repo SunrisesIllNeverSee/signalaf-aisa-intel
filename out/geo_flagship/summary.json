@@ -1,0 +1,115 @@
+{
+  "answers": 80,
+  "failed": 0,
+  "answers_mentioning_sigrank_or_signalaf": 1,
+  "mentions_by_engine": {
+    "chat_gpt": 0,
+    "claude": 0,
+    "gemini": 0,
+    "perplexity": 1
+  },
+  "top_cited_domains": [
+    [
+      "worklytics.co",
+      9
+    ],
+    [
+      "learn.microsoft.com",
+      5
+    ],
+    [
+      "larridin.com",
+      4
+    ],
+    [
+      "activtrak.com",
+      4
+    ],
+    [
+      "insightful.io",
+      3
+    ],
+    [
+      "anthropic.com",
+      3
+    ],
+    [
+      "hubstaff.com",
+      2
+    ],
+    [
+      "nebuly.com",
+      2
+    ],
+    [
+      "nordlayer.com",
+      2
+    ],
+    [
+      "sfailabs.com",
+      2
+    ],
+    [
+      "fortune.com",
+      2
+    ],
+    [
+      "skillpanel.com",
+      2
+    ],
+    [
+      "clickup.com",
+      2
+    ],
+    [
+      "github.com",
+      2
+    ],
+    [
+      "onemodel.co",
+      2
+    ],
+    [
+      "sogolytics.com",
+      2
+    ],
+    [
+      "cloudeagle.ai",
+      2
+    ],
+    [
+      "aisa.to",
+      2
+    ],
+    [
+      "atlassian.com",
+      2
+    ],
+    [
+      "pressw.ai",
+      2
+    ],
+    [
+      "tokscale.ai",
+      2
+    ],
+    [
+      "viberank.app",
+      2
+    ],
+    [
+      "tokentracker.cc",
+      2
+    ],
+    [
+      "vertexaisearch.cloud.google.com",
+      2
+    ],
+    [
+      "arxiv.org",
+      2
+    ]
+  ],
+  "spent_usd": 2.2142,
+  "elapsed_s": 181.7
+}

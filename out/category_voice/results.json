@@ -1,0 +1,176 @@
+[
+  {
+    "keyword": "ai adoption",
+    "status": "Ok.",
+    "result": [
+      {
+        "total_count": 203,
+        "offset": 0,
+        "items_count": 15,
+        "aggregated_metrics": null,
+        "items": [
+          {
+            "domain": "www.youtube.com",
+            "location": 2840,
+            "language": "en",
+            "platform": "google",
+            "metrics": {
+              "mentions": 27,
+              "ai_search_volume": 4010
+            }
+          },
+          {
+            "domain": "www.linkedin.com",
+            "location": 2840,
+            "language": "en",
+            "platform": "google",
+            "metrics": {
+              "mentions": 16,
+              "ai_search_volume": 1170
+            }
+          },
+          {
+            "domain": "www.mckinsey.com",
+            "location": 2840,
+            "language": "en",
+            "platform": "google",
+            "metrics": {
+              "mentions": 14,
+              "ai_search_volume": 2690
+            }
+          },
+          {
+            "domain": "www.deloitte.com",
+            "location": 2840,
+            "language": "en",
+            "platform": "google",
+            "metrics": {
+              "mentions": 6,
+              "ai_search_volume": 2600
+            }
+          },
+          {
+            "domain": "finance.yahoo.com",
+            "location": 2840,
+            "language": "en",
+            "platform": "google",
+            "metrics": {
+              "mentions": 6,
+              "ai_search_volume": 510
+            }
+          },
+          {
+            "domain": "www.federalreserve.gov",
+            "location": 2840,
+            "language": "en",
+            "platform": "google",
+            "metrics": {
+              "mentions": 5,
+              "ai_search_volume": 1720
+            }
+          },
+          {
+            "domain": "www.forbes.com",
+            "location": 2840,
+            "language": "en",
+            "platform": "google",
+            "metrics": {
+              "mentions": 5,
+              "ai_search_volume": 1680
+            }
+          },
+          {
+            "domain": "online.hbs.edu",
+            "location": 2840,
+            "language": "en",
+            "platform": "google",
+            "metrics": {
+              "mentions": 5,
+              "ai_search_volume": 720
+            }
+          },
+          {
+            "domain": "www.facebook.com",
+            "location": 2840,
+            "language": "en",
+            "platform": "google",
+            "metrics": {
+              "mentions": 5,
+              "ai_search_volume": 320
+            }
+          },
+          {
+            "domain": "hai.stanford.edu",
+            "location": 2840,
+            "language": "en",
+            "platform": "google",
+            "metrics": {
+              "mentions": 4,
+              "ai_search_volume": 1740
+            }
+          },
+          {
+            "domain": "www.fortinet.com",
+            "location": 2840,
+            "language": "en",
+            "platform": "google",
+            "metrics": {
+              "mentions": 4,
+              "ai_search_volume": 1490
+            }
+          },
+          {
+            "domain": "www.secondtalent.com",
+            "location": 2840,
+            "language": "en",
+            "platform": "google",
+            "metrics": {
+              "mentions": 4,
+              "ai_search_volume": 1290
+            }
+          },
+          {
+            "domain": "www.weforum.org",
+            "location": 2840,
+            "language": "en",
+            "platform": "google",
+            "metrics": {
+              "mentions": 4,
+              "ai_search_volume": 610
+            }
+          },
+          {
+            "domain": "www.microsoft.com",
+            "location": 2840,
+            "language": "en",
+            "platform": "google",
+            "metrics": {
+              "mentions": 4,
+              "ai_search_volume": 600
+            }
+          },
+          {
+            "domain": "www.stlouisfed.org",
+            "location": 2840,
+            "language": "en",
+            "platform": "google",
+            "metrics": {
+              "mentions": 4,
+              "ai_search_volume": 170
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "keyword": "ai usage analytics",
+    "status": 402,
+    "result": null
+  },
+  {
+    "keyword": "ai enablement",
+    "status": 402,
+    "result": null
+  }
+]

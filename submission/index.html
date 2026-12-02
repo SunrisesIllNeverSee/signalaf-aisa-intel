@@ -65,7 +65,7 @@ footer{border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:va
   <div class="stat"><b class="num">124</b><span>mid-market orgs profiled</span></div>
   <div class="stat"><b class="num">101</b><span>hiring AI roles outside engineering</span></div>
   <div class="stat"><b class="num">231</b><span>distinct AI roles outside engineering</span></div>
-  <div class="stat"><b class="num">$14.10</b><span>total AIsa spend, every run</span></div>
+  <div class="stat"><b class="num">$19.90</b><span>total AIsa spend, every run</span></div>
 </div>
 
 <section>
@@ -114,6 +114,24 @@ footer{border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:va
   </table></div>
   <p><strong>What this tells SignalAF:</strong> ChatGPT and Perplexity already cite us when someone asks for a public leaderboard. For the questions an AI enablement, governance or HR lead actually asks, we are absent, and Worklytics, Larridin, Nudge Security and Visier are named instead. That gap is now a measured number we can re-run weekly.</p>
   <p class="note">6 of 10 questions shown; all 40 answers with their cited sites are in <span class="num">out/geo/</span>. A first attempt sent ChatGPT a field its reasoning model rejects; those 6 calls failed unbilled and the run was repeated.</p>
+</section>
+
+<section>
+  <h2>Measuring the gap: AI share of voice</h2>
+  <p>We spent the rest of the credits turning that one result into a baseline. Every number below is from live AIsa calls on 2 Dec 2026.</p>
+  <div class="stats">
+    <div class="stat"><b class="num">0</b><span>SignalAF mentions in the LLM Mentions database (Google AI and ChatGPT)</span></div>
+    <div class="stat"><b class="num">3,175</b><span>Hubstaff mentions in Google AI answers</span></div>
+    <div class="stat"><b class="num">201</b><span>Worklytics mentions in Google AI answers, with 15 staff</span></div>
+    <div class="stat"><b class="num">142</b><span>more AI answers checked on flagship and repeat runs</span></div>
+  </div>
+  <ul>
+    <li><strong>Flagship models agree with cheap ones.</strong> 20 buyer questions on GPT-6.2, Claude Opus 5.5, Gemini 4 and Sonar Pro (80/80 answers, $2.21): SignalAF cited once, by Perplexity. Worklytics was the most-cited vendor (9).</li>
+    <li><strong>Perplexity cites us every time.</strong> In all four runs Perplexity named signalaf.com for the leaderboard question. ChatGPT did once in four runs; Claude and Gemini never did.</li>
+    <li><strong>The vendors that win AI answers are small.</strong> Apollo puts Worklytics at 15 staff, Larridin 26, Nudge Security 55, Jellyfish 230, Visier 530. AI visibility here is won by content, not company size, which is a gap SignalAF can close.</li>
+    <li><strong>Mention volume in Google AI answers:</strong> Hubstaff 3,175, ActivTrak 1,662, Visier 1,501, Insightful 769, Nudge Security 581, Jellyfish 531, Worklytics 201, Larridin 43, SignalAF 0.</li>
+  </ul>
+  <p class="note">Sources: DataForSEO LLM Mentions (multi-target metrics and mention search) and LLM Responses, Apollo enrich and job postings, all through AIsa. Data in <span class="num">out/share_of_voice/</span>, <span class="num">out/geo_flagship/</span>, <span class="num">out/geo_repeat*/</span> and <span class="num">out/vendors/</span>. The repeat runs stopped early at the budget cap.</p>
 </section>
 
 <section>
@@ -183,6 +201,6 @@ footer{border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:va
 </section>
 
 <footer>
-  Total session spend: <span class="num">$14.10</span> of $20 (a probe, three top-company runs, one MCP check, a 5-org trial, the mid-market landscape and the AI-answer check), measured from AIsa's per-call cost header. The first $3.65 was reconciled against the console balance ($21.00 → $17.35). Code: Python standard library, 16 unit tests, hard budget cap, raw responses kept privately for audit.
+  Total session spend: <span class="num">$19.90</span> of $20 (a probe, three top-company runs, one MCP check, a 5-org trial, the mid-market landscape, four AI-answer runs, vendor profiles and the LLM Mentions share-of-voice baseline; AIsa then returned 402 on further calls), measured from AIsa's per-call cost header. The first $3.65 was reconciled against the console balance ($21.00 → $17.35). Code: Python standard library, 16 unit tests, hard budget cap, raw responses kept privately for audit.
 </footer>
 </div>

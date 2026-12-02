@@ -1,0 +1,966 @@
+{
+  "cap_usd": 5.6,
+  "spent_usd": 2.2142,
+  "calls": [
+    {
+      "ts": "2026-12-02T15:29:01+00:00",
+      "endpoint": "dfs/perplexity/live",
+      "status": 200,
+      "ms": 5585,
+      "billed_est_usd": 0.05,
+      "actual_usd": 0.014088,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "14088"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:04+00:00",
+      "endpoint": "dfs/claude/live",
+      "status": 200,
+      "ms": 8777,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.025696,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "25696"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:06+00:00",
+      "endpoint": "dfs/claude/live",
+      "status": 200,
+      "ms": 10148,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.080444,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "80444"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:10+00:00",
+      "endpoint": "dfs/gemini/live",
+      "status": 200,
+      "ms": 9085,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.006219,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "6219"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:11+00:00",
+      "endpoint": "dfs/perplexity/live",
+      "status": 200,
+      "ms": 6386,
+      "billed_est_usd": 0.05,
+      "actual_usd": 0.017244,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "17244"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:12+00:00",
+      "endpoint": "dfs/gemini/live",
+      "status": 200,
+      "ms": 16556,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.008631,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "8631"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:16+00:00",
+      "endpoint": "dfs/chat_gpt/live",
+      "status": 200,
+      "ms": 20313,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.043038,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "43038"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:17+00:00",
+      "endpoint": "dfs/perplexity/live",
+      "status": 200,
+      "ms": 4850,
+      "billed_est_usd": 0.05,
+      "actual_usd": 0.012621,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "12621"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:18+00:00",
+      "endpoint": "dfs/claude/live",
+      "status": 200,
+      "ms": 7972,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.025748,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "25748"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:19+00:00",
+      "endpoint": "dfs/chat_gpt/live",
+      "status": 200,
+      "ms": 24028,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.03495,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "34950"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:24+00:00",
+      "endpoint": "dfs/chat_gpt/live",
+      "status": 200,
+      "ms": 18516,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.043608,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "43608"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:26+00:00",
+      "endpoint": "dfs/perplexity/live",
+      "status": 200,
+      "ms": 6407,
+      "billed_est_usd": 0.05,
+      "actual_usd": 0.017352,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "17352"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:26+00:00",
+      "endpoint": "dfs/claude/live",
+      "status": 200,
+      "ms": 9303,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.025716,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "25716"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:28+00:00",
+      "endpoint": "dfs/gemini/live",
+      "status": 200,
+      "ms": 9659,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.006228,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "6228"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:33+00:00",
+      "endpoint": "dfs/gemini/live",
+      "status": 200,
+      "ms": 22518,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.011616,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "11616"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:34+00:00",
+      "endpoint": "dfs/perplexity/live",
+      "status": 200,
+      "ms": 5963,
+      "billed_est_usd": 0.05,
+      "actual_usd": 0.017523,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "17523"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:36+00:00",
+      "endpoint": "dfs/claude/live",
+      "status": 200,
+      "ms": 9671,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.07972,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "79720"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:36+00:00",
+      "endpoint": "dfs/chat_gpt/live",
+      "status": 200,
+      "ms": 20658,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.03487,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "34870"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:43+00:00",
+      "endpoint": "dfs/claude/live",
+      "status": 200,
+      "ms": 9762,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.025672,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "25672"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:44+00:00",
+      "endpoint": "dfs/perplexity/live",
+      "status": 200,
+      "ms": 8071,
+      "billed_est_usd": 0.05,
+      "actual_usd": 0.017316,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "17316"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:45+00:00",
+      "endpoint": "dfs/chat_gpt/live",
+      "status": 200,
+      "ms": 21139,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.043868,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "43868"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:47+00:00",
+      "endpoint": "dfs/gemini/live",
+      "status": 200,
+      "ms": 11054,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.006218,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "6218"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:51+00:00",
+      "endpoint": "dfs/perplexity/live",
+      "status": 200,
+      "ms": 4020,
+      "billed_est_usd": 0.05,
+      "actual_usd": 0.010731,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "10731"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:51+00:00",
+      "endpoint": "dfs/gemini/live",
+      "status": 200,
+      "ms": 24536,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.009995,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "9995"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:55+00:00",
+      "endpoint": "dfs/chat_gpt/live",
+      "status": 200,
+      "ms": 11347,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.030478,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "30478"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:55+00:00",
+      "endpoint": "dfs/claude/live",
+      "status": 200,
+      "ms": 10543,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.085564,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "85564"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:56+00:00",
+      "endpoint": "dfs/chat_gpt/live",
+      "status": 200,
+      "ms": 22991,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.0345,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "34500"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:29:59+00:00",
+      "endpoint": "dfs/claude/live",
+      "status": 200,
+      "ms": 8791,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.025688,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "25688"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:02+00:00",
+      "endpoint": "dfs/perplexity/live",
+      "status": 200,
+      "ms": 7418,
+      "billed_est_usd": 0.05,
+      "actual_usd": 0.017568,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "17568"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:06+00:00",
+      "endpoint": "dfs/gemini/live",
+      "status": 200,
+      "ms": 20600,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.037878,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "37878"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:09+00:00",
+      "endpoint": "dfs/claude/live",
+      "status": 200,
+      "ms": 9299,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.025668,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "25668"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:10+00:00",
+      "endpoint": "dfs/chat_gpt/live",
+      "status": 200,
+      "ms": 19664,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.03331,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "33310"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:11+00:00",
+      "endpoint": "dfs/gemini/live",
+      "status": 200,
+      "ms": 15990,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.035424,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "35424"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:14+00:00",
+      "endpoint": "dfs/perplexity/live",
+      "status": 200,
+      "ms": 7956,
+      "billed_est_usd": 0.05,
+      "actual_usd": 0.01734,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "17340"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:19+00:00",
+      "endpoint": "dfs/perplexity/live",
+      "status": 200,
+      "ms": 4765,
+      "billed_est_usd": 0.05,
+      "actual_usd": 0.014238,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "14238"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:19+00:00",
+      "endpoint": "dfs/gemini/live",
+      "status": 200,
+      "ms": 16895,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.007638,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "7638"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:20+00:00",
+      "endpoint": "dfs/claude/live",
+      "status": 200,
+      "ms": 9784,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.025668,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "25668"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:21+00:00",
+      "endpoint": "dfs/chat_gpt/live",
+      "status": 200,
+      "ms": 25201,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.035302,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "35302"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:24+00:00",
+      "endpoint": "dfs/gemini/live",
+      "status": 200,
+      "ms": 13480,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.007251,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "7251"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:28+00:00",
+      "endpoint": "dfs/claude/live",
+      "status": 200,
+      "ms": 8573,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.025708,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "25708"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:29+00:00",
+      "endpoint": "dfs/perplexity/live",
+      "status": 200,
+      "ms": 7208,
+      "billed_est_usd": 0.05,
+      "actual_usd": 0.017268,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "17268"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:29+00:00",
+      "endpoint": "dfs/chat_gpt/live",
+      "status": 200,
+      "ms": 19996,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.043328,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "43328"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:33+00:00",
+      "endpoint": "dfs/perplexity/live",
+      "status": 200,
+      "ms": 4544,
+      "billed_est_usd": 0.05,
+      "actual_usd": 0.011148,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "11148"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:34+00:00",
+      "endpoint": "dfs/gemini/live",
+      "status": 200,
+      "ms": 13860,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.006222,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "6222"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:36+00:00",
+      "endpoint": "dfs/chat_gpt/live",
+      "status": 200,
+      "ms": 11567,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.030692,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "30692"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:38+00:00",
+      "endpoint": "dfs/claude/live",
+      "status": 200,
+      "ms": 10498,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.083168,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "83168"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:40+00:00",
+      "endpoint": "dfs/gemini/live",
+      "status": 200,
+      "ms": 11831,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.006738,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "6738"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:41+00:00",
+      "endpoint": "dfs/chat_gpt/live",
+      "status": 200,
+      "ms": 22512,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.034788,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "34788"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:43+00:00",
+      "endpoint": "dfs/perplexity/live",
+      "status": 200,
+      "ms": 4680,
+      "billed_est_usd": 0.05,
+      "actual_usd": 0.013938,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "13938"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:46+00:00",
+      "endpoint": "dfs/claude/live",
+      "status": 200,
+      "ms": 12014,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.08062,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "80620"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:49+00:00",
+      "endpoint": "dfs/chat_gpt/live",
+      "status": 200,
+      "ms": 15733,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.032456,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "32456"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:50+00:00",
+      "endpoint": "dfs/claude/live",
+      "status": 200,
+      "ms": 9288,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.025672,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "25672"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:52+00:00",
+      "endpoint": "dfs/gemini/live",
+      "status": 200,
+      "ms": 9155,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.006216,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "6216"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:58+00:00",
+      "endpoint": "dfs/chat_gpt/live",
+      "status": 200,
+      "ms": 18024,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.014984,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "14984"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:30:59+00:00",
+      "endpoint": "dfs/perplexity/live",
+      "status": 200,
+      "ms": 13359,
+      "billed_est_usd": 0.05,
+      "actual_usd": 0.017343,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "17343"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:00+00:00",
+      "endpoint": "dfs/claude/live",
+      "status": 200,
+      "ms": 9901,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.08446,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "84460"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:01+00:00",
+      "endpoint": "dfs/gemini/live",
+      "status": 200,
+      "ms": 25633,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.009351,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "9351"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:04+00:00",
+      "endpoint": "dfs/perplexity/live",
+      "status": 200,
+      "ms": 5170,
+      "billed_est_usd": 0.05,
+      "actual_usd": 0.014178,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "14178"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:06+00:00",
+      "endpoint": "dfs/gemini/live",
+      "status": 200,
+      "ms": 13636,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.007716,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "7716"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:10+00:00",
+      "endpoint": "dfs/claude/live",
+      "status": 200,
+      "ms": 9578,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.025668,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "25668"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:10+00:00",
+      "endpoint": "dfs/perplexity/live",
+      "status": 200,
+      "ms": 6338,
+      "billed_est_usd": 0.05,
+      "actual_usd": 0.017247,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "17247"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:11+00:00",
+      "endpoint": "dfs/gemini/live",
+      "status": 200,
+      "ms": 9861,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.006213,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "6213"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:14+00:00",
+      "endpoint": "dfs/chat_gpt/live",
+      "status": 200,
+      "ms": 24710,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.045598,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "45598"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:19+00:00",
+      "endpoint": "dfs/chat_gpt/live",
+      "status": 200,
+      "ms": 19592,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.033424,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "33424"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:19+00:00",
+      "endpoint": "dfs/perplexity/live",
+      "status": 200,
+      "ms": 7699,
+      "billed_est_usd": 0.05,
+      "actual_usd": 0.017505,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "17505"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:20+00:00",
+      "endpoint": "dfs/claude/live",
+      "status": 200,
+      "ms": 10328,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.081192,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "81192"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:27+00:00",
+      "endpoint": "dfs/perplexity/live",
+      "status": 200,
+      "ms": 6693,
+      "billed_est_usd": 0.05,
+      "actual_usd": 0.017313,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "17313"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:28+00:00",
+      "endpoint": "dfs/gemini/live",
+      "status": 200,
+      "ms": 8914,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.006214,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "6214"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:28+00:00",
+      "endpoint": "dfs/claude/live",
+      "status": 200,
+      "ms": 9092,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.025668,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "25668"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:33+00:00",
+      "endpoint": "dfs/chat_gpt/live",
+      "status": 200,
+      "ms": 27082,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.045616,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "45616"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:35+00:00",
+      "endpoint": "dfs/gemini/live",
+      "status": 200,
+      "ms": 24713,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.01102,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "11020"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:35+00:00",
+      "endpoint": "dfs/chat_gpt/live",
+      "status": 200,
+      "ms": 21444,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.034052,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "34052"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:36+00:00",
+      "endpoint": "dfs/claude/live",
+      "status": 200,
+      "ms": 8352,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.02566,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "25660"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:39+00:00",
+      "endpoint": "dfs/perplexity/live",
+      "status": 200,
+      "ms": 5841,
+      "billed_est_usd": 0.05,
+      "actual_usd": 0.014934,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "14934"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:43+00:00",
+      "endpoint": "dfs/gemini/live",
+      "status": 200,
+      "ms": 14986,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.008006,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "8006"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:43+00:00",
+      "endpoint": "dfs/perplexity/live",
+      "status": 200,
+      "ms": 4341,
+      "billed_est_usd": 0.05,
+      "actual_usd": 0.011109,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "11109"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:44+00:00",
+      "endpoint": "dfs/claude/live",
+      "status": 200,
+      "ms": 8605,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.079668,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "79668"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:47+00:00",
+      "endpoint": "dfs/chat_gpt/live",
+      "status": 200,
+      "ms": 20121,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.034702,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "34702"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:54+00:00",
+      "endpoint": "dfs/chat_gpt/live",
+      "status": 200,
+      "ms": 18991,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.04356,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "43560"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T15:31:57+00:00",
+      "endpoint": "dfs/gemini/live",
+      "status": 200,
+      "ms": 20802,
+      "billed_est_usd": 0.12,
+      "actual_usd": 0.011184,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "11184"
+      },
+      "note": ""
+    }
+  ]
+}

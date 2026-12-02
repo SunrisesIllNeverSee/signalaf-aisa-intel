@@ -32,6 +32,20 @@ QUESTIONS = [
     "How can HR measure AI skills and AI fluency across employees?",
     "Which companies provide AI workforce analytics for enterprises?",
 ]
+FLAGSHIP = {"chat_gpt": ("gpt-6.2-sol", 0.12), "claude": ("claude-opus-5-5", 0.12),
+            "gemini": ("gemini-4-hydrogen", 0.12), "perplexity": ("sonar-pro", 0.05)}
+MORE_QUESTIONS = [
+    "How do I know if my company's Copilot or ChatGPT Enterprise rollout is working?",
+    "What is a good benchmark for AI tool adoption rate in a 1,000-person company?",
+    "Tools to see which employees are AI power users",
+    "How do I measure prompt quality or AI usage quality across a team?",
+    "What data shows how developers really use AI coding agents day to day?",
+    "How can a CFO verify the productivity impact of AI spending?",
+    "Independent research on how professionals use Claude and ChatGPT in practice",
+    "What KPIs should a Chief AI Officer report to the board?",
+    "How do consulting firms assess a client's AI readiness?",
+    "Which vendors measure AI adoption without reading employees' prompts?",
+]
 OURS = re.compile(r"sigrank|signalaf|signal\s?af|tokenpull", re.I)
 DOMAIN = re.compile(r"https?://(?:www\.)?([a-z0-9.-]+\.[a-z]{2,})", re.I)
 
@@ -68,7 +82,12 @@ def _answer_text(res):
     return " ".join(out)
 
 
-def main(cap):
+def main(cap, tier="base", out_dir="out/geo"):
+    global ENGINES, QUESTIONS
+    if tier == "flagship":
+        ENGINES = FLAGSHIP
+    if tier in ("flagship", "base20"):
+        QUESTIONS = QUESTIONS + MORE_QUESTIONS
     for e, (_, p) in ENGINES.items():
         ac.PRICE[f"dfs/{e}/live"] = p
     c = ac.AisaClient(ledger=ac.Ledger(cap_usd=cap), raw_dir="raw")
@@ -92,7 +111,7 @@ def main(cap):
                "answers_mentioning_sigrank_or_signalaf": sum(r["mentions_us"] for r in ok),
                "mentions_by_engine": dict(by_engine), "top_cited_domains": dom.most_common(25),
                "spent_usd": round(c.ledger.spent_usd, 4), "elapsed_s": round(time.time() - t0, 1)}
-    out = Path("out/geo")
+    out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
     (out / "answers.json").write_text(json.dumps(rows, indent=2))
     (out / "summary.json").write_text(json.dumps(summary, indent=2))
@@ -105,4 +124,7 @@ if __name__ == "__main__":
     load_env()
     ap = argparse.ArgumentParser()
     ap.add_argument("--cap", type=float, default=3.0)
-    main(ap.parse_args().cap)
+    ap.add_argument("--tier", default="base", choices=["base", "base20", "flagship"])
+    ap.add_argument("--out", default="out/geo")
+    a = ap.parse_args()
+    main(a.cap, a.tier, a.out)

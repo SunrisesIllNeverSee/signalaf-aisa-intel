@@ -1,0 +1,114 @@
+{
+  "answers": 21,
+  "failed": 59,
+  "answers_mentioning_sigrank_or_signalaf": 1,
+  "mentions_by_engine": {
+    "chat_gpt": 0,
+    "perplexity": 1,
+    "claude": 0
+  },
+  "top_cited_domains": [
+    [
+      "worklytics.co",
+      5
+    ],
+    [
+      "larridin.com",
+      4
+    ],
+    [
+      "activtrak.com",
+      3
+    ],
+    [
+      "insightful.io",
+      3
+    ],
+    [
+      "learn.microsoft.com",
+      2
+    ],
+    [
+      "nebuly.com",
+      2
+    ],
+    [
+      "fortune.com",
+      2
+    ],
+    [
+      "skillpanel.com",
+      2
+    ],
+    [
+      "clickup.com",
+      2
+    ],
+    [
+      "onemodel.co",
+      2
+    ],
+    [
+      "sogolytics.com",
+      2
+    ],
+    [
+      "aisa.to",
+      2
+    ],
+    [
+      "atlassian.com",
+      2
+    ],
+    [
+      "pressw.ai",
+      2
+    ],
+    [
+      "gowindmill.com",
+      2
+    ],
+    [
+      "support.controlup.com",
+      1
+    ],
+    [
+      "aiplusinfo.com",
+      1
+    ],
+    [
+      "hubstaff.com",
+      1
+    ],
+    [
+      "ithy.com",
+      1
+    ],
+    [
+      "nordlayer.com",
+      1
+    ],
+    [
+      "sfailabs.com",
+      1
+    ],
+    [
+      "zapier.com",
+      1
+    ],
+    [
+      "aiassemblylines.com",
+      1
+    ],
+    [
+      "appinventiv.com",
+      1
+    ],
+    [
+      "eitt.academy",
+      1
+    ]
+  ],
+  "spent_usd": 0.1736,
+  "elapsed_s": 35.7
+}
