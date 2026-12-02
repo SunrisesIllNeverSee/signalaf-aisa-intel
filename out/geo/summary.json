@@ -1,0 +1,115 @@
+{
+  "answers": 40,
+  "failed": 0,
+  "answers_mentioning_sigrank_or_signalaf": 2,
+  "mentions_by_engine": {
+    "chat_gpt": 1,
+    "claude": 0,
+    "gemini": 0,
+    "perplexity": 1
+  },
+  "top_cited_domains": [
+    [
+      "worklytics.co",
+      6
+    ],
+    [
+      "vertexaisearch.cloud.google.com",
+      5
+    ],
+    [
+      "nudgesecurity.com",
+      3
+    ],
+    [
+      "aisa.to",
+      3
+    ],
+    [
+      "hubstaff.com",
+      2
+    ],
+    [
+      "learn.microsoft.com",
+      2
+    ],
+    [
+      "work-management.org",
+      2
+    ],
+    [
+      "onemodel.co",
+      2
+    ],
+    [
+      "larridin.com",
+      2
+    ],
+    [
+      "labs.scale.com",
+      2
+    ],
+    [
+      "github.com",
+      2
+    ],
+    [
+      "sogolytics.com",
+      2
+    ],
+    [
+      "insightful.io",
+      2
+    ],
+    [
+      "arcade.dev",
+      2
+    ],
+    [
+      "gartner.com",
+      2
+    ],
+    [
+      "venn.com",
+      2
+    ],
+    [
+      "cribble.dev",
+      2
+    ],
+    [
+      "signalaf.com",
+      2
+    ],
+    [
+      "axify.io",
+      2
+    ],
+    [
+      "jellyfish.co",
+      2
+    ],
+    [
+      "bryq.com",
+      2
+    ],
+    [
+      "electives.io",
+      2
+    ],
+    [
+      "visier.com",
+      2
+    ],
+    [
+      "blogs.microsoft.com",
+      1
+    ],
+    [
+      "employee-monitoring.net",
+      1
+    ]
+  ],
+  "spent_usd": 0.4404,
+  "elapsed_s": 83.8
+}

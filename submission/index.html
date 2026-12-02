@@ -65,7 +65,7 @@ footer{border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:va
   <div class="stat"><b class="num">124</b><span>mid-market orgs profiled</span></div>
   <div class="stat"><b class="num">101</b><span>hiring AI roles outside engineering</span></div>
   <div class="stat"><b class="num">231</b><span>distinct AI roles outside engineering</span></div>
-  <div class="stat"><b class="num">$13.46</b><span>total AIsa spend, every run</span></div>
+  <div class="stat"><b class="num">$14.10</b><span>total AIsa spend, every run</span></div>
 </div>
 
 <section>
@@ -96,6 +96,24 @@ footer{border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:va
     <div class="finding"><b>Every retailer we profiled is hiring</b><span>11 of 11 consumer and retail organizations post AI roles outside engineering, from supply chain to HR.</span></div>
     <div class="finding"><b>Industrial firms build a pipeline</b><span>Industrial and hardware firms account for 9 of the 26 early-career AI roles (internships and graduate programs), more than any other industry.</span></div>
   </div>
+</section>
+
+<section>
+  <h2>Then we asked the AI engines our buyers ask</h2>
+  <p>The people in those 231 roles research tools by asking AI assistants. Through AIsa's DataForSEO endpoints we put <strong>10 buyer questions to ChatGPT, Claude, Gemini and Perplexity</strong>, all with web search on, and recorded which sites each answer cites. <span class="num">40/40</span> answers returned, for <span class="num">$0.44</span>.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Buyer question (abridged)</th><th>Most-cited sites</th><th class="r">SignalAF</th></tr></thead>
+    <tbody>
+      <tr><td>Public leaderboard ranking AI power users by real usage?</td><td>cribble.dev, signalaf.com</td><td class="r num">2 of 4</td></tr>
+      <tr><td>Tools to measure how well employees use AI</td><td>worklytics.co, hubstaff.com</td><td class="r num">0 of 4</td></tr>
+      <tr><td>What an AI enablement lead should track</td><td>sogolytics.com, worklytics.co</td><td class="r num">0 of 4</td></tr>
+      <tr><td>Platforms for AI governance teams</td><td>nudgesecurity.com, gartner.com</td><td class="r num">0 of 4</td></tr>
+      <tr><td>Metrics for Claude Code or Cursor use</td><td>axify.io, jellyfish.co</td><td class="r num">0 of 4</td></tr>
+      <tr><td>AI workforce analytics vendors</td><td>visier.com</td><td class="r num">0 of 4</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>What this tells SignalAF:</strong> ChatGPT and Perplexity already cite us when someone asks for a public leaderboard. For the questions an AI enablement, governance or HR lead actually asks, we are absent, and Worklytics, Larridin, Nudge Security and Visier are named instead. That gap is now a measured number we can re-run weekly.</p>
+  <p class="note">6 of 10 questions shown; all 40 answers with their cited sites are in <span class="num">out/geo/</span>. A first attempt sent ChatGPT a field its reasoning model rejects; those 6 calls failed unbilled and the run was repeated.</p>
 </section>
 
 <section>
@@ -165,6 +183,6 @@ footer{border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:va
 </section>
 
 <footer>
-  Total session spend: <span class="num">$13.46</span> of $20 (a probe, three top-company runs, one MCP check, a 5-org trial and the mid-market landscape), measured from AIsa's per-call cost header. The first $3.65 was reconciled against the console balance ($21.00 → $17.35). Code: Python standard library, 12 unit tests, hard budget cap, raw responses kept privately for audit.
+  Total session spend: <span class="num">$14.10</span> of $20 (a probe, three top-company runs, one MCP check, a 5-org trial, the mid-market landscape and the AI-answer check), measured from AIsa's per-call cost header. The first $3.65 was reconciled against the console balance ($21.00 → $17.35). Code: Python standard library, 16 unit tests, hard budget cap, raw responses kept privately for audit.
 </footer>
 </div>
