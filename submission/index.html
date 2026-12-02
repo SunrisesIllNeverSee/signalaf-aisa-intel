@@ -1,0 +1,128 @@
+<title>SigRank AI-Adoption Scan</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Archivo:wght@600;800&display=swap">
+<style>
+/* Layout: single reading column, a results ledger in the middle, mono for every measured number. */
+:root{
+  --bg:#f6f7f5; --surface:#ffffff; --fg:#16201c; --muted:#5b6862; --line:#d9dfdb;
+  --accent:#0a6248; --accent-soft:#e6f3ee; --warn:#7f4a00;
+  --display:"Archivo",system-ui,sans-serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1412; --surface:#161d1a; --fg:#e7ede9; --muted:#9aa8a1; --line:#2a3430;
+  --accent:#4cc79c; --accent-soft:#16302a; --warn:#e0a24a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1412; --surface:#161d1a; --fg:#e7ede9; --muted:#9aa8a1; --line:#2a3430;
+  --accent:#4cc79c; --accent-soft:#16302a; --warn:#e0a24a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6}
+.wrap{max-width:880px;margin:0 auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:40px}
+header{display:flex;flex-direction:column;gap:10px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,5vw,42px);line-height:1.1;margin:0;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:22px;margin:0 0 12px;text-wrap:balance}
+p{margin:0;max-width:66ch}
+.lede{color:var(--muted);font-size:18px}
+section{display:flex;flex-direction:column;gap:12px}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.stat{background:var(--surface);padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.stat b{font-family:var(--mono);font-size:24px;font-weight:500;color:var(--accent)}
+.stat span{font-size:13px;color:var(--muted)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td.r{text-align:right}
+.step{font-family:var(--mono);font-size:12px;color:var(--accent);white-space:nowrap}
+ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;max-width:66ch}
+.note{font-size:13px;color:var(--muted)}
+.tag{display:inline-block;font-family:var(--mono);font-size:11px;padding:1px 6px;border-radius:3px;background:var(--accent-soft);color:var(--accent)}
+.tag.w{background:transparent;border:1px solid var(--warn);color:var(--warn)}
+footer{border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:var(--muted)}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">AIsa Ignition Program · SigRank / SignalAF · 2 Dec 2026</div>
+  <h1>Finding where AI is entering the workforce</h1>
+  <p class="lede">We used five AIsa data APIs, all on one key, to find organizations bringing AI into work outside engineering. Every fact in the results comes from a live API call.</p>
+</header>
+
+<div class="stats">
+  <div class="stat"><b class="num">20</b><span>non-software orgs profiled</span></div>
+  <div class="stat"><b class="num">48</b><span>AI roles outside engineering</span></div>
+  <div class="stat"><b class="num">95/95</b><span>AIsa calls succeeded</span></div>
+  <div class="stat"><b class="num">$1.43</b><span>final run, $0.07 per org</span></div>
+</div>
+
+<section>
+  <h2>1 · Business need</h2>
+  <p>SignalAF publishes SigRank, a set of benchmarks of how people actually operate AI, measured from real usage. Our buyers are organizations putting AI into everyday work <strong>outside engineering</strong>: finance, HR, legal, commercial and operations. Until now we found them by hand, through news and LinkedIn browsing. That doesn't scale, and it leaves no evidence trail.</p>
+</section>
+
+<section>
+  <h2>2 · How we used AIsa</h2>
+  <p>One AIsa key, five APIs from two providers (Apollo and Brave), chained into one pipeline:</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Step</th><th>AIsa API</th><th>What it gave us</th><th class="r">Calls</th><th class="r">Cost</th></tr></thead>
+    <tbody>
+      <tr><td class="step">Discover</td><td>Apollo company search, filtered on job titles like “AI enablement”, “AI transformation” and “head of AI”</td><td>77 orgs hiring for AI adoption</td><td class="r num">4</td><td class="r num">$0.079</td></tr>
+      <tr><td class="step">Enrich</td><td>Apollo organization enrich</td><td>Industry and headcount, used to drop 11 software companies</td><td class="r num">31</td><td class="r num">$0.612</td></tr>
+      <tr><td class="step">Hiring</td><td>Apollo job postings</td><td>AI roles outside engineering, from live postings</td><td class="r num">20</td><td class="r num">$0.395</td></tr>
+      <tr><td class="step">Buyers</td><td>Apollo people search</td><td>AI-transformation leader <em>titles</em> only, no personal data kept</td><td class="r num">20</td><td class="r num">$0.240</td></tr>
+      <tr><td class="step">Evidence</td><td>Brave news search</td><td>Recent public coverage for each org</td><td class="r num">20</td><td class="r num">$0.100</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li><strong>One key, one bill.</strong> We needed no separate Apollo or Brave contracts, keys or billing accounts.</li>
+    <li><strong>Spend we could control.</strong> Our code reads AIsa's published per-call prices to set a hard budget before each call. It also logs the actual cost from the <span class="num">x-aisa-customer-cost-micros-usd</span> header on every response.</li>
+    <li><strong>Provenance.</strong> Every field records the AIsa endpoint and the UTC time it came from. Verified API data is kept separate from our own fit score.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>3 · Outcome</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Org</th><th>Industry</th><th class="r">Staff</th><th class="r">AI roles</th><th>Example AI role outside engineering</th></tr></thead>
+    <tbody>
+      <tr><td>Deloitte</td><td>Consulting</td><td class="r num">539k</td><td class="r num">9</td><td>Cyber Manager: AI Security</td></tr>
+      <tr><td>McKinsey &amp; Company</td><td>Consulting</td><td class="r num">38k</td><td class="r num">7</td><td>Asset Leader, Optimus AI</td></tr>
+      <tr><td>Accenture</td><td>Consulting</td><td class="r num">814k</td><td class="r num">4</td><td>Treasury Technology, AI &amp; Digital Innovation Consultant</td></tr>
+      <tr><td>HSBC</td><td>Financial services</td><td class="r num">209k</td><td class="r num">3</td><td>AI Monitoring and Governance Manager</td></tr>
+      <tr><td>Sanofi</td><td>Pharmaceuticals</td><td class="r num">77k</td><td class="r num">3</td><td>Associate Director, Patient Agentic Analytics</td></tr>
+      <tr><td>Pfizer</td><td>Pharmaceuticals</td><td class="r num">75k</td><td class="r num">2</td><td>Administrative Assistant, AI Acceleration</td></tr>
+      <tr><td>The New York Times</td><td>Newspapers</td><td class="r num">6k</td><td class="r num">2</td><td>Manager, AI Strategy &amp; Enablement</td></tr>
+      <tr><td>PepsiCo</td><td>Food &amp; beverages</td><td class="r num">306k</td><td class="r num">2</td><td>AI Incident Response Subject Matter Expert</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">8 of 20 shown. The rest: Dell Technologies, NVIDIA, Apple, Emirates, Samsung Electronics, Anthropic, EY, PwC, JPMorganChase, Walt Disney, Schneider Electric and Citi. All 20 have named AI-transformation leader titles. AI role counts are unique titles in live job postings, read through AIsa on 2 Dec 2026.</p>
+  <p><strong>What this tells SignalAF:</strong> AI work is moving into governance, commercial, customer care, treasury, patient analytics and admin roles. Every one of these organizations has named AI-transformation leaders, and they are the buyers for team-level AI operating benchmarks.</p>
+
+  <h2 style="margin-top:12px">What we learned</h2>
+  <ul>
+    <li><span class="tag">fixed</span> Company search doesn't return industry or headcount. We ran once without enrichment, saw the gap, and added Apollo enrich, which became 43% of spend.</li>
+    <li><span class="tag">fixed</span> Companies post the same job in many locations, which inflated our counts (Deloitte 15→9, HSBC 10→3). We now count unique titles, and a test covers it.</li>
+    <li><span class="tag w">open</span> Matching news on the org name plus an AI term is noisy, so we report news as candidate evidence only.</li>
+    <li><span class="tag w">open</span> Apollo's industry labels count Dell, NVIDIA, Apple and Samsung as non-software. A stricter filter would surface more non-tech organizations.</li>
+  </ul>
+
+  <h2 style="margin-top:12px">Next</h2>
+  <ul>
+    <li>A weekly scan for organizations newly hiring AI roles outside engineering, re-checking only what changed.</li>
+    <li>A GEO monitor using DataForSEO through AIsa, tracking whether SigRank is cited in AI answers for its category.</li>
+  </ul>
+
+  <h2 style="margin-top:12px">Feedback for AIsa</h2>
+  <ul>
+    <li>Industry and headcount filters inside company search would cut wasted enrichment calls.</li>
+    <li>A unified schema for job postings and people (the “resource layer”) would make our classifier independent of any one vendor.</li>
+    <li>A usage API would let us reconcile spend without opening the console.</li>
+  </ul>
+</section>
+
+<footer>
+  Total session spend: <span class="num">$3.65</span> across 253 calls (one probe and three runs), measured from AIsa's per-call cost header and matching the console balance change ($21.00 → $17.35). Code: Python standard library, 12 unit tests, hard budget cap, raw responses kept privately for audit.
+</footer>
+</div>

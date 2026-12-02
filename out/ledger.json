@@ -1,0 +1,1187 @@
+{
+  "cap_usd": 6.0,
+  "spent_est_usd": 1.4262,
+  "elapsed_s": 117.3,
+  "calls": [
+    {
+      "ts": "2026-12-02T14:55:14+00:00",
+      "endpoint": "apollo/mixed_companies/search",
+      "status": 200,
+      "ms": 1585,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:15+00:00",
+      "endpoint": "apollo/mixed_companies/search",
+      "status": 200,
+      "ms": 1434,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:16+00:00",
+      "endpoint": "apollo/mixed_companies/search",
+      "status": 200,
+      "ms": 1259,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:18+00:00",
+      "endpoint": "apollo/mixed_companies/search",
+      "status": 200,
+      "ms": 1206,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:19+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1028,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:20+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1569,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:21+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1265,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:23+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1454,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:25+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1563,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:26+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1384,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:27+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1150,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:29+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1475,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:30+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1399,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:31+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1436,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:33+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1691,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:34+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1219,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:36+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1381,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:37+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1219,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:38+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1054,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:40+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1512,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:41+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1245,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:42+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1379,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:44+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1483,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:45+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1058,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:46+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1125,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:47+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1584,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:48+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 945,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:49+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1054,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:51+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1356,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:52+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1069,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:53+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1080,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:54+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1118,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:55+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1105,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:57+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1399,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:58+00:00",
+      "endpoint": "apollo/organizations/enrich",
+      "status": 200,
+      "ms": 1334,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:55:59+00:00",
+      "endpoint": "apollo/job_postings",
+      "status": 200,
+      "ms": 981,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:00+00:00",
+      "endpoint": "apollo/mixed_people/api_search",
+      "status": 200,
+      "ms": 1230,
+      "billed_est_usd": 0.012,
+      "actual_usd": 0.012,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "12000",
+        "x-aisa-price-key": "normal"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:02+00:00",
+      "endpoint": "brave/news/search",
+      "status": 200,
+      "ms": 1615,
+      "billed_est_usd": 0.005,
+      "actual_usd": 0.005,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "5000",
+        "x-aisa-price-key": "trial"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:03+00:00",
+      "endpoint": "apollo/job_postings",
+      "status": 200,
+      "ms": 1017,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:04+00:00",
+      "endpoint": "apollo/mixed_people/api_search",
+      "status": 200,
+      "ms": 1330,
+      "billed_est_usd": 0.012,
+      "actual_usd": 0.012,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "12000",
+        "x-aisa-price-key": "normal"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:06+00:00",
+      "endpoint": "brave/news/search",
+      "status": 200,
+      "ms": 1686,
+      "billed_est_usd": 0.005,
+      "actual_usd": 0.005,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "5000",
+        "x-aisa-price-key": "trial"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:07+00:00",
+      "endpoint": "apollo/job_postings",
+      "status": 200,
+      "ms": 1375,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:08+00:00",
+      "endpoint": "apollo/mixed_people/api_search",
+      "status": 200,
+      "ms": 1009,
+      "billed_est_usd": 0.012,
+      "actual_usd": 0.012,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "12000",
+        "x-aisa-price-key": "normal"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:09+00:00",
+      "endpoint": "brave/news/search",
+      "status": 200,
+      "ms": 1264,
+      "billed_est_usd": 0.005,
+      "actual_usd": 0.005,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "5000",
+        "x-aisa-price-key": "trial"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:10+00:00",
+      "endpoint": "apollo/job_postings",
+      "status": 200,
+      "ms": 975,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:11+00:00",
+      "endpoint": "apollo/mixed_people/api_search",
+      "status": 200,
+      "ms": 978,
+      "billed_est_usd": 0.012,
+      "actual_usd": 0.012,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "12000",
+        "x-aisa-price-key": "normal"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:13+00:00",
+      "endpoint": "brave/news/search",
+      "status": 200,
+      "ms": 1439,
+      "billed_est_usd": 0.005,
+      "actual_usd": 0.005,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "5000",
+        "x-aisa-price-key": "trial"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:14+00:00",
+      "endpoint": "apollo/job_postings",
+      "status": 200,
+      "ms": 1157,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:15+00:00",
+      "endpoint": "apollo/mixed_people/api_search",
+      "status": 200,
+      "ms": 967,
+      "billed_est_usd": 0.012,
+      "actual_usd": 0.012,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "12000",
+        "x-aisa-price-key": "normal"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:16+00:00",
+      "endpoint": "brave/news/search",
+      "status": 200,
+      "ms": 1169,
+      "billed_est_usd": 0.005,
+      "actual_usd": 0.005,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "5000",
+        "x-aisa-price-key": "trial"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:17+00:00",
+      "endpoint": "apollo/job_postings",
+      "status": 200,
+      "ms": 1122,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:18+00:00",
+      "endpoint": "apollo/mixed_people/api_search",
+      "status": 200,
+      "ms": 998,
+      "billed_est_usd": 0.012,
+      "actual_usd": 0.012,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "12000",
+        "x-aisa-price-key": "normal"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:19+00:00",
+      "endpoint": "brave/news/search",
+      "status": 200,
+      "ms": 1140,
+      "billed_est_usd": 0.005,
+      "actual_usd": 0.005,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "5000",
+        "x-aisa-price-key": "trial"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:21+00:00",
+      "endpoint": "apollo/job_postings",
+      "status": 200,
+      "ms": 1391,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:23+00:00",
+      "endpoint": "apollo/mixed_people/api_search",
+      "status": 200,
+      "ms": 1822,
+      "billed_est_usd": 0.012,
+      "actual_usd": 0.012,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "12000",
+        "x-aisa-price-key": "normal"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:24+00:00",
+      "endpoint": "brave/news/search",
+      "status": 200,
+      "ms": 1148,
+      "billed_est_usd": 0.005,
+      "actual_usd": 0.005,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "5000",
+        "x-aisa-price-key": "trial"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:25+00:00",
+      "endpoint": "apollo/job_postings",
+      "status": 200,
+      "ms": 1203,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:26+00:00",
+      "endpoint": "apollo/mixed_people/api_search",
+      "status": 200,
+      "ms": 1225,
+      "billed_est_usd": 0.012,
+      "actual_usd": 0.012,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "12000",
+        "x-aisa-price-key": "normal"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:27+00:00",
+      "endpoint": "brave/news/search",
+      "status": 200,
+      "ms": 1247,
+      "billed_est_usd": 0.005,
+      "actual_usd": 0.005,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "5000",
+        "x-aisa-price-key": "trial"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:29+00:00",
+      "endpoint": "apollo/job_postings",
+      "status": 200,
+      "ms": 1162,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:30+00:00",
+      "endpoint": "apollo/mixed_people/api_search",
+      "status": 200,
+      "ms": 1268,
+      "billed_est_usd": 0.012,
+      "actual_usd": 0.012,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "12000",
+        "x-aisa-price-key": "normal"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:31+00:00",
+      "endpoint": "brave/news/search",
+      "status": 200,
+      "ms": 1306,
+      "billed_est_usd": 0.005,
+      "actual_usd": 0.005,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "5000",
+        "x-aisa-price-key": "trial"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:33+00:00",
+      "endpoint": "apollo/job_postings",
+      "status": 200,
+      "ms": 1422,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:34+00:00",
+      "endpoint": "apollo/mixed_people/api_search",
+      "status": 200,
+      "ms": 1064,
+      "billed_est_usd": 0.012,
+      "actual_usd": 0.012,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "12000",
+        "x-aisa-price-key": "normal"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:35+00:00",
+      "endpoint": "brave/news/search",
+      "status": 200,
+      "ms": 1163,
+      "billed_est_usd": 0.005,
+      "actual_usd": 0.005,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "5000",
+        "x-aisa-price-key": "trial"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:36+00:00",
+      "endpoint": "apollo/job_postings",
+      "status": 200,
+      "ms": 1239,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:38+00:00",
+      "endpoint": "apollo/mixed_people/api_search",
+      "status": 200,
+      "ms": 1437,
+      "billed_est_usd": 0.012,
+      "actual_usd": 0.012,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "12000",
+        "x-aisa-price-key": "normal"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:39+00:00",
+      "endpoint": "brave/news/search",
+      "status": 200,
+      "ms": 1231,
+      "billed_est_usd": 0.005,
+      "actual_usd": 0.005,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "5000",
+        "x-aisa-price-key": "trial"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:40+00:00",
+      "endpoint": "apollo/job_postings",
+      "status": 200,
+      "ms": 990,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:41+00:00",
+      "endpoint": "apollo/mixed_people/api_search",
+      "status": 200,
+      "ms": 923,
+      "billed_est_usd": 0.012,
+      "actual_usd": 0.012,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "12000",
+        "x-aisa-price-key": "normal"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:42+00:00",
+      "endpoint": "brave/news/search",
+      "status": 200,
+      "ms": 1271,
+      "billed_est_usd": 0.005,
+      "actual_usd": 0.005,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "5000",
+        "x-aisa-price-key": "trial"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:43+00:00",
+      "endpoint": "apollo/job_postings",
+      "status": 200,
+      "ms": 988,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:44+00:00",
+      "endpoint": "apollo/mixed_people/api_search",
+      "status": 200,
+      "ms": 1212,
+      "billed_est_usd": 0.012,
+      "actual_usd": 0.012,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "12000",
+        "x-aisa-price-key": "normal"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:46+00:00",
+      "endpoint": "brave/news/search",
+      "status": 200,
+      "ms": 1360,
+      "billed_est_usd": 0.005,
+      "actual_usd": 0.005,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "5000",
+        "x-aisa-price-key": "trial"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:46+00:00",
+      "endpoint": "apollo/job_postings",
+      "status": 200,
+      "ms": 959,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:48+00:00",
+      "endpoint": "apollo/mixed_people/api_search",
+      "status": 200,
+      "ms": 1083,
+      "billed_est_usd": 0.012,
+      "actual_usd": 0.012,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "12000",
+        "x-aisa-price-key": "normal"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:49+00:00",
+      "endpoint": "brave/news/search",
+      "status": 200,
+      "ms": 1186,
+      "billed_est_usd": 0.005,
+      "actual_usd": 0.005,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "5000",
+        "x-aisa-price-key": "trial"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:50+00:00",
+      "endpoint": "apollo/job_postings",
+      "status": 200,
+      "ms": 1246,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:51+00:00",
+      "endpoint": "apollo/mixed_people/api_search",
+      "status": 200,
+      "ms": 1354,
+      "billed_est_usd": 0.012,
+      "actual_usd": 0.012,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "12000",
+        "x-aisa-price-key": "normal"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:53+00:00",
+      "endpoint": "brave/news/search",
+      "status": 200,
+      "ms": 1268,
+      "billed_est_usd": 0.005,
+      "actual_usd": 0.005,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "5000",
+        "x-aisa-price-key": "trial"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:54+00:00",
+      "endpoint": "apollo/job_postings",
+      "status": 200,
+      "ms": 1102,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:55+00:00",
+      "endpoint": "apollo/mixed_people/api_search",
+      "status": 200,
+      "ms": 954,
+      "billed_est_usd": 0.012,
+      "actual_usd": 0.012,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "12000",
+        "x-aisa-price-key": "normal"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:56+00:00",
+      "endpoint": "brave/news/search",
+      "status": 200,
+      "ms": 1070,
+      "billed_est_usd": 0.005,
+      "actual_usd": 0.005,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "5000",
+        "x-aisa-price-key": "trial"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:57+00:00",
+      "endpoint": "apollo/job_postings",
+      "status": 200,
+      "ms": 1070,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:58+00:00",
+      "endpoint": "apollo/mixed_people/api_search",
+      "status": 200,
+      "ms": 1057,
+      "billed_est_usd": 0.012,
+      "actual_usd": 0.012,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "12000",
+        "x-aisa-price-key": "normal"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:56:59+00:00",
+      "endpoint": "brave/news/search",
+      "status": 200,
+      "ms": 1126,
+      "billed_est_usd": 0.005,
+      "actual_usd": 0.005,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "5000",
+        "x-aisa-price-key": "trial"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:57:00+00:00",
+      "endpoint": "apollo/job_postings",
+      "status": 200,
+      "ms": 1441,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:57:01+00:00",
+      "endpoint": "apollo/mixed_people/api_search",
+      "status": 200,
+      "ms": 959,
+      "billed_est_usd": 0.012,
+      "actual_usd": 0.012,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "12000",
+        "x-aisa-price-key": "normal"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:57:03+00:00",
+      "endpoint": "brave/news/search",
+      "status": 200,
+      "ms": 1607,
+      "billed_est_usd": 0.005,
+      "actual_usd": 0.005,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "5000",
+        "x-aisa-price-key": "trial"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:57:04+00:00",
+      "endpoint": "apollo/job_postings",
+      "status": 200,
+      "ms": 949,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:57:05+00:00",
+      "endpoint": "apollo/mixed_people/api_search",
+      "status": 200,
+      "ms": 999,
+      "billed_est_usd": 0.012,
+      "actual_usd": 0.012,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "12000",
+        "x-aisa-price-key": "normal"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:57:06+00:00",
+      "endpoint": "brave/news/search",
+      "status": 200,
+      "ms": 1081,
+      "billed_est_usd": 0.005,
+      "actual_usd": 0.005,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "5000",
+        "x-aisa-price-key": "trial"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:57:07+00:00",
+      "endpoint": "apollo/job_postings",
+      "status": 200,
+      "ms": 1177,
+      "billed_est_usd": 0.01975,
+      "actual_usd": 0.01975,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "19750"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:57:08+00:00",
+      "endpoint": "apollo/mixed_people/api_search",
+      "status": 200,
+      "ms": 1039,
+      "billed_est_usd": 0.012,
+      "actual_usd": 0.012,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "12000",
+        "x-aisa-price-key": "normal"
+      },
+      "note": ""
+    },
+    {
+      "ts": "2026-12-02T14:57:09+00:00",
+      "endpoint": "brave/news/search",
+      "status": 200,
+      "ms": 1067,
+      "billed_est_usd": 0.005,
+      "actual_usd": 0.005,
+      "cost_headers": {
+        "x-aisa-customer-cost-micros-usd": "5000",
+        "x-aisa-price-key": "trial"
+      },
+      "note": ""
+    }
+  ]
+}

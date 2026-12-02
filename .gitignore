@@ -1,0 +1,9 @@
+.env
+raw/
+out_run1/
+out_run2/
+__pycache__/
+.pytest_cache/
+docs/openapi.json
+.impeccable/
+08_SUBMISSION_EMAIL.md

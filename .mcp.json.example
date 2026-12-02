@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "signalaf-intel": {
+      "command": "python3",
+      "args": ["-m", "src.mcp_server"],
+      "cwd": "/path/to/signalaf-aisa-intel",
+      "env": { "AISA_API_KEY": "<your AIsa key>" }
+    }
+  }
+}

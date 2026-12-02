@@ -1,0 +1,100 @@
+{
+  "name": "Unilever",
+  "domain": "unilever.com",
+  "apollo_org_id": "6131f47c6f7265000138e775",
+  "verified": {
+    "industry": "consumer goods",
+    "employees": 97000,
+    "linkedin_url": "http://www.linkedin.com/company/unilever",
+    "hq": "England, United Kingdom",
+    "job_postings": {
+      "total": 100,
+      "unique_titles": 76,
+      "ai_total": 1,
+      "ai_non_engineering": 1,
+      "ai_non_engineering_titles": [
+        "Senior Manager \u2013 Agentic FinOps"
+      ]
+    },
+    "decision_maker_titles": [
+      "AI Governance Transformation Manager",
+      "Chief Digital & AI Officer / CDIO",
+      "Chief Digital Officer (CDO)",
+      "Chief Digital Officer (CDO) / Head of Technology & Data - Beauty & Wellbeing",
+      "Chief People Officer",
+      "Chief People, Transformation and Sustainability Officer| Chairman, Hindustan Unilever Foundation",
+      "Deputy Director Data Transformation AI Learning",
+      "Domestos Masterbrand & AI Transformation Senior Marketing Manager",
+      "Head of Artificial Intelligence",
+      "Head of Digital Transformation - AI Security"
+    ],
+    "news_evidence": [
+      {
+        "title": "Jio and Accenture plan a $480 million venture to sell enterprise AI in the US and Europe - Startup Fortune",
+        "url": "https://startupfortune.com/jio-and-accenture-plan-a-480-million-venture-to-sell-enterprise-ai-in-the-us-and-europe/",
+        "age": "37 minutes ago"
+      },
+      {
+        "title": "How Unilever tailors AI focus to business outcomes | CIO Dive",
+        "url": "https://www.ciodive.com/news/unilever-tailors-ai-focus-business-outcomes/832799/",
+        "age": "October 13, 2026"
+      },
+      {
+        "title": "Unilever\u2019s 92% / AI\u2019s 126% - The Frontier",
+        "url": "https://appliscale.substack.com/p/unilevers-92-ais-126",
+        "age": "1 day ago"
+      },
+      {
+        "title": "How to Build Workforce Confidence During AI Disruption | Seramount",
+        "url": "https://seramount.com/articles/three-keys-to-building-workforce-confidence-through-ai-disruption",
+        "age": "September 21, 2026"
+      },
+      {
+        "title": "Leading Teams in the Age of AI Co-Workers: A New Approach to Leadership | Accredian Blog",
+        "url": "https://accredian.com/blog/leading-teams-in-the-age-of-ai-co-workers-a-new-approach-to-leadership",
+        "age": "4 days ago"
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "source": "AIsa > Apollo organizations/enrich",
+      "at": "2026-12-02T15:06:14+00:00"
+    },
+    {
+      "source": "AIsa > Apollo job_postings",
+      "at": "2026-12-02T15:06:15+00:00",
+      "status": "ok"
+    },
+    {
+      "source": "AIsa > Apollo mixed_people/api_search",
+      "at": "2026-12-02T15:06:17+00:00",
+      "status": "ok"
+    },
+    {
+      "source": "AIsa > Brave news/search",
+      "at": "2026-12-02T15:06:19+00:00",
+      "status": "ok"
+    }
+  ],
+  "inferred": {
+    "score": 80,
+    "tier": "A",
+    "components": {
+      "non_software_industry": 20,
+      "scale": 20,
+      "ai_non_eng_hiring": 10,
+      "ai_any_hiring": 5,
+      "ai_leadership": 15,
+      "public_evidence": 10
+    },
+    "note": "Fit score is SignalAF's weighting of the verified fields, not AIsa data. News = candidate evidence."
+  },
+  "retrieved_at": "2026-12-02T15:06:19+00:00",
+  "spend": {
+    "spent_usd": 0.0565,
+    "budget_usd": 0.1,
+    "calls": 4,
+    "cost_source": "AIsa x-aisa-customer-cost-micros-usd header"
+  }
+}

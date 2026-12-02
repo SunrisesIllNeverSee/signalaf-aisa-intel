@@ -1,0 +1,1973 @@
+[
+  {
+    "name": "Deloitte",
+    "domain": "deloitte.com",
+    "apollo_org_id": "54a1233869702d8ed4ee5703",
+    "verified": {
+      "industry": "management consulting",
+      "employees": 539000,
+      "linkedin_url": "http://www.linkedin.com/company/deloitte",
+      "hq": "New York, New York, United States",
+      "headcount_12mo_growth": 0.07106808742073584,
+      "discovered_via_job_title_filter": [
+        "AI enablement",
+        "AI adoption",
+        "AI transformation"
+      ],
+      "job_postings": {
+        "total": 100,
+        "unique_titles": 67,
+        "ai_total": 12,
+        "ai_non_engineering": 9,
+        "ai_non_engineering_titles": [
+          "Cyber Manager: AI Security, Infrastructure",
+          "Cyber Senior Consultant: AI Security, Infrastructure",
+          "Cyber - Senior Consultant, AI Data Security",
+          "Cyber Manager: AI Data Security",
+          "Cyber Senior Manager: AI Security, Infrastructure",
+          "Cyber Senior Consultant: AI Security, Identity",
+          "Cyber Manager: AI Security, Identity",
+          "(Senior) Manager Data, Tech & AI in de Financi\u00eble Sector",
+          "(Senior) Consultant Data, Tech & AI in de Financi\u00eble Sector"
+        ]
+      },
+      "decision_maker_titles": [
+        "AI Transformation Leader",
+        "AI Transformation Manager",
+        "Associate Director - Strategy, AI and Transformation",
+        "Director - AI Strategy & Transformation",
+        "Director - AI Transformation & Data Engineering",
+        "Director AI Transformation in Financial Services",
+        "Driving AI Transformation",
+        "Enterprise AI Transformation",
+        "Managing Director, AI Transformation (Generative AI)"
+      ],
+      "news_evidence": [
+        {
+          "title": "Deloitte Says Agentic AI Requires Enterprise-Wide Work Redesign | Welcome.AI",
+          "url": "https://welcome.ai/content/deloitte-says-agentic-ai-requires-enterprise-wide-work-redesign",
+          "age": "3 days ago"
+        },
+        {
+          "title": "Deloitte Accuses Contractor of Stealing AI Trade Secrets",
+          "url": "https://big4news.com/p/deloitte-ai-trade-secrets-stolen-lawsuit-cybersecurith",
+          "age": "27 minutes ago"
+        },
+        {
+          "title": "Deloitte Expands AWS Collaboration to Help Enterprises Rebuild Their Core Systems for AI",
+          "url": "https://prnewswire.com/news-releases/deloitte-expands-aws-collaboration-to-help-enterprises-rebuild-their-core-systems-for-ai-302950892.html",
+          "age": "2 days ago"
+        },
+        {
+          "title": "Deloitte and AWS expand collaboration to advance enterprise AI - Engineering.com",
+          "url": "https://engineering.com/deloitte-and-aws-expand-collaboration-to-advance-enterprise-ai",
+          "age": "1 day ago"
+        },
+        {
+          "title": "Deloitte's AI Problem Is Becoming a Recurring Thing - Going Concern",
+          "url": "https://goingconcern.com/deloittes-ai-problem-is-becoming-a-recurring-thing",
+          "age": "19 hours ago"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo mixed_companies/search",
+        "at": "2026-12-02T14:55:14+00:00"
+      },
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T14:55:22+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T14:55:59+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T14:56:00+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T14:56:02+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 100,
+      "tier": "A",
+      "components": {
+        "non_software_industry": 20,
+        "scale": 20,
+        "ai_non_eng_hiring": 30,
+        "ai_any_hiring": 5,
+        "ai_leadership": 15,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields above, not AIsa data."
+    }
+  },
+  {
+    "name": "Dell Technologies",
+    "domain": "dell.com",
+    "apollo_org_id": "54a128ff69702dab37537a01",
+    "verified": {
+      "industry": "computer hardware",
+      "employees": 97000,
+      "linkedin_url": "http://www.linkedin.com/company/delltechnologies",
+      "hq": "Round Rock, Texas, United States",
+      "headcount_12mo_growth": 0.005963213939980639,
+      "discovered_via_job_title_filter": [
+        "AI enablement",
+        "AI adoption",
+        "AI transformation"
+      ],
+      "job_postings": {
+        "total": 100,
+        "unique_titles": 75,
+        "ai_total": 16,
+        "ai_non_engineering": 9,
+        "ai_non_engineering_titles": [
+          "Senior Client Principal - AI Strategist (FDE Unit)",
+          "Consultant, Technical Program Management - AI Development & Agent Ops",
+          "Advisory AI Data Specialist - FDE",
+          "Senior AI Network & Compute Consultant",
+          "Senior Program Manager - AI Infrastructure Services",
+          "G\u0142\u00f3wny In\u017cynier G\u0142\u00f3wna In\u017cynierka ds. Integracji i Diagnostyki Szaf AI",
+          "Senior Program Manager- AI Infrastructure Services",
+          "Senior Analyst, Technical Program Management \u2014 AI Delivery and Enablement",
+          "AI Data Specialist"
+        ]
+      },
+      "decision_maker_titles": [
+        "AI Transformation Director",
+        "AI Transformation Specialist",
+        "AI Transformation Strategist",
+        "Chief Privacy Officer & VP of AI Legal/GRC",
+        "Director - Digital / AI Transformation",
+        "Director Analytics (AI & Transformation)",
+        "Director, AI Transformation (Individual Contributor)",
+        "Head of AI",
+        "Head of Artificial Intelligence",
+        "Vice President, AI Strategy & Transformation, Business Transformation, & Data Science"
+      ],
+      "news_evidence": [
+        {
+          "title": "Dell Unveils Nvidia-powered AI Data Platform Upgrades - Dataconomy",
+          "url": "https://dataconomy.com/2026/12/02/dell-unveils-nvidia-powered-ai-data-platform-upgrades",
+          "age": "1 hour ago"
+        },
+        {
+          "title": "More than 1,000 Dell employees graduate from AI skills programme",
+          "url": "https://businessplus.ie/news/1000-dell-employees-ai-skills-programme",
+          "age": "2 days ago"
+        },
+        {
+          "title": "Dell Technologies Stocks Jump 5.86% as AI Server Rebound Spotlights $132 Billion Backlog",
+          "url": "https://gurufocus.com/news/9230156/dell-technologies-stocks-jump-586-as-ai-server-rebound-spotlights-132-billion-backlog",
+          "age": "2 days ago"
+        },
+        {
+          "title": "Tickeron",
+          "url": "https://tickeron.com/blogs/dell-vs-wdc-contrasting-ai-infrastructure-plays-52278",
+          "age": "30 minutes ago"
+        },
+        {
+          "title": "Dell Technologies Inc. (DELL): AI Server Boom Could Drive Further Upside",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-inc-dell-ai-131805787.html",
+          "age": "3 days ago"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo mixed_companies/search",
+        "at": "2026-12-02T14:55:14+00:00"
+      },
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T14:55:46+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T14:56:43+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T14:56:44+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T14:56:46+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 100,
+      "tier": "A",
+      "components": {
+        "non_software_industry": 20,
+        "scale": 20,
+        "ai_non_eng_hiring": 30,
+        "ai_any_hiring": 5,
+        "ai_leadership": 15,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields above, not AIsa data."
+    }
+  },
+  {
+    "name": "McKinsey & Company",
+    "domain": "mckinsey.com",
+    "apollo_org_id": "5f4a5607938e740001fd17fa",
+    "verified": {
+      "industry": "management consulting",
+      "employees": 38000,
+      "linkedin_url": "http://www.linkedin.com/company/mckinsey",
+      "hq": "New York, New York, United States",
+      "headcount_12mo_growth": 0.01474908200734394,
+      "discovered_via_job_title_filter": [
+        "AI enablement",
+        "AI adoption",
+        "AI transformation"
+      ],
+      "job_postings": {
+        "total": 100,
+        "unique_titles": 92,
+        "ai_total": 25,
+        "ai_non_engineering": 7,
+        "ai_non_engineering_titles": [
+          "Business Analyst Intern - Tech & AI",
+          "Asset Leader - Optimus AI",
+          "Data Science Consultant - QuantumBlack, AI by McKinsey",
+          "Associate - Tech & AI",
+          "Physical AI Data Science Consultant - QuantumBlack Labs",
+          "Data Science Intern - QuantumBlack, AI by McKinsey",
+          "Data Science Summer Intern - QuantumBlack, AI by McKinsey"
+        ]
+      },
+      "decision_maker_titles": [
+        "AI Transformation Expert",
+        "AI Transformation Leader",
+        "Chief Transformation Officer",
+        "Data & AI Transformation Manager",
+        "Director, AI & Automation",
+        "Director, Firm AI Transformation Office",
+        "Enterprise AI Transformation",
+        "Global Leader, AI Transformation",
+        "Global Leader, Digital and AI Transformation"
+      ],
+      "news_evidence": [
+        {
+          "title": "THE QUIET STORM: HOW AI IS RESTRUCTURING THE LABOR MARKET",
+          "url": "https://alanparis.substack.com/p/the-quiet-storm-how-ai-is-restructuring",
+          "age": "1 day ago"
+        },
+        {
+          "title": "McKinsey & Company (@McKinsey) on X",
+          "url": "https://x.com/McKinsey/status/2124608947352948869",
+          "age": "1 week ago"
+        },
+        {
+          "title": "How to get a job at McKinsey: don\u2019t be a \u2018fragile\u2019 overachiever",
+          "url": "https://archive.is/G6nKX",
+          "age": "1 day ago"
+        },
+        {
+          "title": "How McKinsey & Company Uses AI: Lilli",
+          "url": "https://imagine.ai/research/mckinsey",
+          "age": "November 1, 2026"
+        },
+        {
+          "title": "The Best Companies for Future Leaders 2027",
+          "url": "https://time.com/article/2026/11/19/best-companies-for-future-leaders-2027",
+          "age": "2 weeks ago"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo mixed_companies/search",
+        "at": "2026-12-02T14:55:14+00:00"
+      },
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T14:55:38+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T14:56:25+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T14:56:26+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T14:56:27+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 100,
+      "tier": "A",
+      "components": {
+        "non_software_industry": 20,
+        "scale": 20,
+        "ai_non_eng_hiring": 30,
+        "ai_any_hiring": 5,
+        "ai_leadership": 15,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields above, not AIsa data."
+    }
+  },
+  {
+    "name": "Accenture",
+    "domain": "accenture.com",
+    "apollo_org_id": "5e57c8f6a4128d0001c8e8ab",
+    "verified": {
+      "industry": "management consulting",
+      "employees": 814000,
+      "linkedin_url": "http://www.linkedin.com/company/accenture",
+      "hq": "Dublin, County Dublin, Ireland",
+      "headcount_12mo_growth": -0.002240051845225097,
+      "discovered_via_job_title_filter": [
+        "AI enablement",
+        "AI adoption",
+        "AI transformation"
+      ],
+      "job_postings": {
+        "total": 100,
+        "unique_titles": 77,
+        "ai_total": 11,
+        "ai_non_engineering": 4,
+        "ai_non_engineering_titles": [
+          "AADC-Industry & Functions-AI & Data-FS Insurance-Analyst 9",
+          "Treasury Technology, AI & Digital Innovation Consultant/Manager",
+          "S&C Global Network - AI - Auto & Industrial- Consultant",
+          "AADC-Industry & Function-AI & Data-S&P-Consultant"
+        ]
+      },
+      "decision_maker_titles": [
+        "AI Transformation",
+        "AI Transformation Director",
+        "AI Transformation Managing Director",
+        "Managing Director & Head of AI",
+        "Managing Director | AI Transformation Lead",
+        "Managing Director, AI Transformation",
+        "Managing Director, AI Transformation (Nordics)",
+        "Principal Director of AI Transformation"
+      ],
+      "news_evidence": [
+        {
+          "title": "Accenture, Jio to invest $480 million in 50:50 AI joint venture - The Hindu",
+          "url": "https://www.thehindu.com/business/Industry/accenture-jio-to-invest-480-million-in-5050-ai-joint-venture/article71768926.ece",
+          "age": "3 hours ago"
+        },
+        {
+          "title": "Accenture bets AI can revive IAV as it buys 70% of the VW engineering firm - Startup Fortune",
+          "url": "https://startupfortune.com/accenture-bets-ai-can-revive-iav-as-it-buys-70-of-the-vw-engineering-firm",
+          "age": "2 days ago"
+        },
+        {
+          "title": "Jio joins hands with Accenture to launch $480 million AI venture - India Today",
+          "url": "https://www.indiatoday.in/business/story/jio-joins-hands-with-accenture-to-launch-480-million-ai-venture-3052202-2026-12-02",
+          "age": "2 hours ago"
+        },
+        {
+          "title": "Jio and Accenture plan a $480 million venture to sell enterprise AI in the US and Europe - Startup Fortune",
+          "url": "https://startupfortune.com/jio-and-accenture-plan-a-480-million-venture-to-sell-enterprise-ai-in-the-us-and-europe/",
+          "age": "27 minutes ago"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo mixed_companies/search",
+        "at": "2026-12-02T14:55:14+00:00"
+      },
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T14:55:26+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T14:56:07+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T14:56:08+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T14:56:09+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 100,
+      "tier": "A",
+      "components": {
+        "non_software_industry": 20,
+        "scale": 20,
+        "ai_non_eng_hiring": 30,
+        "ai_any_hiring": 5,
+        "ai_leadership": 15,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields above, not AIsa data."
+    }
+  },
+  {
+    "name": "NVIDIA",
+    "domain": "nvidia.com",
+    "apollo_org_id": "5f50a22da4560d00e3eddf31",
+    "verified": {
+      "industry": "computer hardware",
+      "employees": 42000,
+      "linkedin_url": "http://www.linkedin.com/company/nvidia",
+      "hq": "Santa Clara, California, United States",
+      "headcount_12mo_growth": 0.1747402851680372,
+      "discovered_via_job_title_filter": [
+        "AI enablement",
+        "AI adoption",
+        "AI transformation"
+      ],
+      "job_postings": {
+        "total": 100,
+        "unique_titles": 93,
+        "ai_total": 13,
+        "ai_non_engineering": 3,
+        "ai_non_engineering_titles": [
+          "Senior Product Manager, Internal AI and Employee Productivity",
+          "Senior Technical Customer Program Manager - AI Datacenter",
+          "Senior Product Manager, AI Physics"
+        ]
+      },
+      "decision_maker_titles": [
+        "AI Transformation Leader",
+        "Director of AI",
+        "Director of Artificial Intelligence",
+        "NVIS Head of AI",
+        "Vice President of Artificial Intelligence",
+        "Vice President of Artificial Intelligence Computing"
+      ],
+      "news_evidence": [
+        {
+          "title": "Nvidia plans to double its workforce in Israel, executive says | Ctech",
+          "url": "https://www.calcalistech.com/ctechnews/article/rjzztuayxx",
+          "age": "4 hours ago"
+        },
+        {
+          "title": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings",
+          "url": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759",
+          "age": "3 days ago"
+        },
+        {
+          "title": "Nvidia commits 200,000+ Blackwell and Rubin GPUs to AI factories in Israel | AP News",
+          "url": "https://apnews.com/article/nvidia-israel-blackwell-ai-eb8da43ddb57206f53777f53a6b877fe",
+          "age": "2 days ago"
+        },
+        {
+          "title": "Nvidia debuts space-based AI server for orbital data centers designed with SpaceX",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html",
+          "age": "1 day ago"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo mixed_companies/search",
+        "at": "2026-12-02T14:55:14+00:00"
+      },
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T14:55:41+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T14:56:33+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T14:56:34+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T14:56:35+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 100,
+      "tier": "A",
+      "components": {
+        "non_software_industry": 20,
+        "scale": 20,
+        "ai_non_eng_hiring": 30,
+        "ai_any_hiring": 5,
+        "ai_leadership": 15,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields above, not AIsa data."
+    }
+  },
+  {
+    "name": "HSBC",
+    "domain": "hsbc.com",
+    "apollo_org_id": "61010064223939000102239c",
+    "verified": {
+      "industry": "financial services",
+      "employees": 209000,
+      "linkedin_url": "http://www.linkedin.com/company/hsbc",
+      "hq": "England, United Kingdom",
+      "headcount_12mo_growth": 0.02072385392979305,
+      "discovered_via_job_title_filter": [
+        "AI enablement",
+        "AI adoption",
+        "AI transformation"
+      ],
+      "job_postings": {
+        "total": 100,
+        "unique_titles": 70,
+        "ai_total": 5,
+        "ai_non_engineering": 3,
+        "ai_non_engineering_titles": [
+          "AI Monitoring and Governance Manager",
+          "AI Migration Lead",
+          "AI Agentic Workstreams Lead"
+        ]
+      },
+      "decision_maker_titles": [
+        "AI Transformation",
+        "AI Transformation Lead",
+        "AVP \u2013 Product Lead, Risk & AI Transformation",
+        "CTO Head Applied Capability Engineering & AI Transformation",
+        "Chief AI Officer",
+        "Digital and AI Transformation",
+        "Enterprise AI Transformation",
+        "Managing Director, Chief AI Officer, Legal",
+        "People & AI Transformation Leader",
+        "Vice President, AI Lead"
+      ],
+      "news_evidence": [
+        {
+          "title": "HSBC's India Restructuring Gains Pace Amid Cost-Cutting Push",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/hsbcs-india-restructuring-gains-pace-142100528.html",
+          "age": "2 days ago"
+        },
+        {
+          "title": "HSBC Private Bank Favours Equities, Gold Outlook | Wisevoter",
+          "url": "https://wisevoter.com/world/2026/12/01/hsbc-private-bank-q1-2027-ai-outlook",
+          "age": "1 day ago"
+        },
+        {
+          "title": "HSBC\u2019s AI Overhaul: Could 20,000 Jobs Really Be at Risk? (2026)",
+          "url": "https://ppmhc.org/article/hsbc-s-ai-overhaul-could-20-000-jobs-really-be-at-risk",
+          "age": "3 days ago"
+        },
+        {
+          "title": "HSBC Reorganizes India Support Roles, Impacting Hundreds of Jobs - Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-27/hsbc-reorganizes-india-support-roles-impacting-hundreds-of-jobs",
+          "age": "6 days ago"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo mixed_companies/search",
+        "at": "2026-12-02T14:55:15+00:00"
+      },
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T14:55:54+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T14:57:00+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T14:57:01+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T14:57:03+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 100,
+      "tier": "A",
+      "components": {
+        "non_software_industry": 20,
+        "scale": 20,
+        "ai_non_eng_hiring": 30,
+        "ai_any_hiring": 5,
+        "ai_leadership": 15,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields above, not AIsa data."
+    }
+  },
+  {
+    "name": "Sanofi",
+    "domain": "sanofi.com",
+    "apollo_org_id": "5a9ea875a6da98d98c6f0360",
+    "verified": {
+      "industry": "pharmaceuticals",
+      "employees": 77000,
+      "linkedin_url": "http://www.linkedin.com/company/sanofi",
+      "hq": "Paris, Ile-de-France, France",
+      "headcount_12mo_growth": 0.0330796744844804,
+      "discovered_via_job_title_filter": [
+        "AI enablement",
+        "AI adoption",
+        "AI transformation"
+      ],
+      "job_postings": {
+        "total": 100,
+        "unique_titles": 91,
+        "ai_total": 5,
+        "ai_non_engineering": 3,
+        "ai_non_engineering_titles": [
+          "IIoT, Industry 4.0 & Industrial AI - Innovation Expert",
+          "Associate Director, Product Owner \u2013 Patient Agentic Analytics",
+          "Commercial Innovation and AI Enablement Lead - Alliance Immunology"
+        ]
+      },
+      "decision_maker_titles": [
+        "Chief Data AI & Transformation Officer",
+        "Chief Digital Officer",
+        "Digital & AI Transformation Strategy Lead",
+        "Digital Platform & AI Transformation Lead",
+        "Director of AI",
+        "Head of AI & Digital Finance Transformation",
+        "Head of AI & Digital Products",
+        "Head of AI Engineering"
+      ],
+      "news_evidence": [
+        {
+          "title": "Press Release: Sanofi appoints Khadija Ben Hammada as Chief People Officer",
+          "url": "https://globenewswire.com/news-release/2026/12/02/3413647/0/en/press-release-sanofi-appoints-khadija-ben-hammada-as-chief-people-officer.html",
+          "age": "8 hours ago"
+        },
+        {
+          "title": "Sanofi Is Using AI Agents To Cut Through Enterprise App-Hopping",
+          "url": "https://forbes.com/sites/victordey/2026/09/25/sanofi-is-using-ai-agents-to-cut-through-enterprise-app-hopping",
+          "age": "September 25, 2026"
+        },
+        {
+          "title": "AI at Scale in Pharma: Sanofi's AI Strategy Explained | IntuitionLabs",
+          "url": "https://intuitionlabs.ai/articles/ai-at-scale-pharma-sanofi-strategy",
+          "age": "March 8, 2026"
+        },
+        {
+          "title": "Legacy System Modernization: Sanofi's AI-Native Path | Elementum",
+          "url": "https://elementum.ai/blog/legacy-system-modernization-sanofi-ai-native",
+          "age": "September 15, 2026"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo mixed_companies/search",
+        "at": "2026-12-02T14:55:15+00:00"
+      },
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T14:55:58+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T14:57:07+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T14:57:08+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T14:57:09+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 100,
+      "tier": "A",
+      "components": {
+        "non_software_industry": 20,
+        "scale": 20,
+        "ai_non_eng_hiring": 30,
+        "ai_any_hiring": 5,
+        "ai_leadership": 15,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields above, not AIsa data."
+    }
+  },
+  {
+    "name": "Pfizer",
+    "domain": "pfizer.com",
+    "apollo_org_id": "54a11e6069702d94a4944501",
+    "verified": {
+      "industry": "pharmaceuticals",
+      "employees": 75000,
+      "linkedin_url": "http://www.linkedin.com/company/pfizer",
+      "hq": "New York, New York, United States",
+      "headcount_12mo_growth": 0.01508036362991973,
+      "discovered_via_job_title_filter": [
+        "AI enablement",
+        "AI adoption",
+        "AI transformation"
+      ],
+      "job_postings": {
+        "total": 100,
+        "unique_titles": 84,
+        "ai_total": 3,
+        "ai_non_engineering": 2,
+        "ai_non_engineering_titles": [
+          "Administrative Assistant, AI Acceleration",
+          "Director, AI Product Management"
+        ]
+      },
+      "decision_maker_titles": [
+        "AI Transformation Director",
+        "Commercial AI Transformation",
+        "Director of OpEx (AI Transformation Lead)",
+        "Director of Product, AI Transformation",
+        "Director, AI Transformation",
+        "Senior Director, AI Innovation and Delivery (Office of the CEO)",
+        "VP, AI Acceleration, CMO",
+        "Vice President, Head of AI Portfolio, Development",
+        "Vice President, PGS Data, Analytics & AI Transformation",
+        "Vice President, US Commercial AI Transformation and Delivery"
+      ],
+      "news_evidence": [
+        {
+          "title": "11/30 | 111 open roles in AI Strategy, Enablement, and Transformation",
+          "url": "https://ketakisodhi.substack.com/p/1130-111-open-roles-in-ai-strategy",
+          "age": "2 days ago"
+        },
+        {
+          "title": "Pfizer Appoints Arpita Saha as Chief R&D AI Officer to Revolutionize Drug Development, ETHRWorld",
+          "url": "https://hr.economictimes.indiatimes.com/amp/news/industry/pfizer-appoints-arpita-saha-as-first-chief-rd-ai-officer/136119816",
+          "age": "1 week ago"
+        },
+        {
+          "title": "From Pfizer to UPS, the newest members of the AIQ 75 share the secrets to upping their AI game | Fortune",
+          "url": "https://fortune.com/2026/09/29/fortune-aiq-75-newcomers-pfizer-ups-cisco-ai-strategy",
+          "age": "September 29, 2026"
+        },
+        {
+          "title": "Pfizer: Enterprise AI Deployment Profile | Imagine",
+          "url": "https://imagine.ai/research/pfizer",
+          "age": "November 1, 2026"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo mixed_companies/search",
+        "at": "2026-12-02T14:55:14+00:00"
+      },
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T14:55:40+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T14:56:29+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T14:56:30+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T14:56:31+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 90,
+      "tier": "A",
+      "components": {
+        "non_software_industry": 20,
+        "scale": 20,
+        "ai_non_eng_hiring": 20,
+        "ai_any_hiring": 5,
+        "ai_leadership": 15,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields above, not AIsa data."
+    }
+  },
+  {
+    "name": "The New York Times",
+    "domain": "nytco.com",
+    "apollo_org_id": "54a12a3169702dc84177b301",
+    "verified": {
+      "industry": "newspapers",
+      "employees": 6000,
+      "linkedin_url": "http://www.linkedin.com/company/the-new-york-times",
+      "hq": "New York, New York, United States",
+      "headcount_12mo_growth": 0.05746924428822495,
+      "discovered_via_job_title_filter": [
+        "AI enablement",
+        "AI adoption",
+        "AI transformation"
+      ],
+      "job_postings": {
+        "total": 100,
+        "unique_titles": 99,
+        "ai_total": 3,
+        "ai_non_engineering": 2,
+        "ai_non_engineering_titles": [
+          "Senior Manager, Commercial AI Search Strategy (AEO/GEO) New New York, NY",
+          "Manager, AI Strategy & Enablement New New York, NY"
+        ]
+      },
+      "decision_maker_titles": [
+        "Director of Customer Care AI Strategy",
+        "Director, Marketing and AI Operations",
+        "Editorial Director of AI Initiatives",
+        "Executive Director of Product, AI Products & Platforms",
+        "Group PM & Director of Operations, AI Products & Platform",
+        "Managing Director, MarTech & AI",
+        "Product Director, AI Products & Platforms",
+        "Senior Director, AI & Off-Platform Discovery, Strategy and Operations",
+        "Senior Vice President, AI Products & Platforms",
+        "Vice President, New AI Products"
+      ],
+      "news_evidence": [
+        {
+          "title": "Did the New York Times Just Accidentally Publish an AI-Generated Article?",
+          "url": "https://futurism.com/artificial-intelligence/new-york-times-ai-generated-article",
+          "age": "1 day ago"
+        },
+        {
+          "title": "Microsoft's 11-developer Cowork team is CEO Satya Nadella's template for a company of 223,000 | Fortune",
+          "url": "https://fortune.com/2026/12/02/satya-nadella-microsoft-buyouts-60000-employees-ai",
+          "age": "4 hours ago"
+        },
+        {
+          "title": "Opinion | A.I. Has a Terrorism Problem - The New York Times",
+          "url": "https://nytimes.com/2026/12/02/opinion/ai-terrorism-boko-haram.html",
+          "age": "5 hours ago"
+        },
+        {
+          "title": "Opinion | What if There Is No A.I. Bubble? - The New York Times",
+          "url": "https://nytimes.com/2026/11/17/opinion/ai-bubble-workers.html",
+          "age": "2 weeks ago"
+        },
+        {
+          "title": "What Do You Want to Know About New York Times Journalism and A.I.? - The New York Times",
+          "url": "https://www.nytimes.com/2026/11/12/insider/nyt-journalism-ai.html",
+          "age": "3 weeks ago"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo mixed_companies/search",
+        "at": "2026-12-02T14:55:14+00:00"
+      },
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T14:55:42+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T14:56:36+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T14:56:38+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T14:56:39+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 90,
+      "tier": "A",
+      "components": {
+        "non_software_industry": 20,
+        "scale": 20,
+        "ai_non_eng_hiring": 20,
+        "ai_any_hiring": 5,
+        "ai_leadership": 15,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields above, not AIsa data."
+    }
+  },
+  {
+    "name": "PepsiCo",
+    "domain": "pepsico.com",
+    "apollo_org_id": "6560b80cbe73ab00f5f858b2",
+    "verified": {
+      "industry": "food & beverages",
+      "employees": 306000,
+      "linkedin_url": "http://www.linkedin.com/company/pepsico",
+      "hq": "Harrison, New York, United States",
+      "headcount_12mo_growth": 0.02288259539954793,
+      "discovered_via_job_title_filter": [
+        "AI enablement",
+        "AI adoption",
+        "AI transformation"
+      ],
+      "job_postings": {
+        "total": 100,
+        "unique_titles": 70,
+        "ai_total": 2,
+        "ai_non_engineering": 2,
+        "ai_non_engineering_titles": [
+          "Business Systems Analyst | Kroger Data & AI Enablement",
+          "AI Incident Response Subject Matter Expert"
+        ]
+      },
+      "decision_maker_titles": [
+        "Associate Director ( AI Products ) ( Agentic AI Driven )",
+        "Associate Director - AI Solutions and Platforms",
+        "Chief Innovation Officer PepsiCo Food Ventures",
+        "Chief People Officer",
+        "Chief People Officer Ecosystem of Growth",
+        "Director - AI Architecture, Strategy and Transformation",
+        "Global Director, AI Solution & Platforms | Head, Generative AI & AI Agent Platforms",
+        "Global Sr. Director, Data & AI | Head, AI Platforms & Solutions",
+        "Senior Director Strategy & Transformation - Data, Analytics & AI",
+        "Senior Director, Global Media Strategy & Capabilities | AI Transformation"
+      ],
+      "news_evidence": [
+        {
+          "title": "PepsiCo: Scaling sustainability with an AI-native operating model",
+          "url": "https://www.pwc.com/us/en/library/case-studies/pepsico-ai-sustainability-case-study.html",
+          "age": "October 9, 2026"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo mixed_companies/search",
+        "at": "2026-12-02T14:55:14+00:00"
+      },
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T14:55:33+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T14:56:14+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T14:56:15+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T14:56:16+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 85,
+      "tier": "A",
+      "components": {
+        "non_software_industry": 20,
+        "scale": 20,
+        "ai_non_eng_hiring": 20,
+        "ai_any_hiring": 5,
+        "ai_leadership": 15,
+        "public_evidence": 5
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields above, not AIsa data."
+    }
+  },
+  {
+    "name": "Apple",
+    "domain": "apple.com",
+    "apollo_org_id": "5fcd2cf3ed78c700f9383e4e",
+    "verified": {
+      "industry": "electrical/electronic manufacturing",
+      "employees": 166000,
+      "linkedin_url": "http://www.linkedin.com/company/apple",
+      "hq": "Cupertino, California, United States",
+      "headcount_12mo_growth": 0.04060760068351924,
+      "discovered_via_job_title_filter": [
+        "AI enablement",
+        "AI adoption",
+        "AI transformation"
+      ],
+      "job_postings": {
+        "total": 100,
+        "unique_titles": 70,
+        "ai_total": 9,
+        "ai_non_engineering": 1,
+        "ai_non_engineering_titles": [
+          "Siri AI Frameworks Evangelist, WWDR"
+        ]
+      },
+      "decision_maker_titles": [
+        "Chief Transformation & AI Strategy Officer",
+        "Director of AI Research",
+        "Director of AI, Proactive Intelligence",
+        "Director of Artificial Intelligence",
+        "Director, Head of AI Legal",
+        "Executive Head | Enterprise AI Transformation",
+        "Maps Leader | Product Excellence \u2022 AI Transformation",
+        "Program Manager - Legal AI Transformation",
+        "VP, AI"
+      ],
+      "news_evidence": [
+        {
+          "title": "OpenAI just fired back at Apple with a serious claim - TheStreet",
+          "url": "https://thestreet.com/investing/stocks/openai-just-fired-back-at-apple-with-a-serious-claim",
+          "age": "3 days ago"
+        },
+        {
+          "title": "Apple Alleges OpenAI Stole 481 Trade Secrets To Build Rival Consumer Devices",
+          "url": "https://forbes.com/sites/siladityaray/2026/12/01/apple-accuses-openai-of-stealing-at-least-481-trade-secrets-calls-it-tip-of-the-iceberg",
+          "age": "1 day ago"
+        },
+        {
+          "title": "Tech layoffs 2026: Tracking all the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others",
+          "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-all-the-job-losses-across-disney-intel-amazon-microsoft-apple-meta-and-others-130925738.html",
+          "age": "1 day ago"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo mixed_companies/search",
+        "at": "2026-12-02T14:55:14+00:00"
+      },
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T14:55:25+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T14:56:03+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T14:56:04+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T14:56:06+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 80,
+      "tier": "A",
+      "components": {
+        "non_software_industry": 20,
+        "scale": 20,
+        "ai_non_eng_hiring": 10,
+        "ai_any_hiring": 5,
+        "ai_leadership": 15,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields above, not AIsa data."
+    }
+  },
+  {
+    "name": "Anthropic",
+    "domain": "anthropic.com",
+    "apollo_org_id": "60b50b73a2cb6800f59961c4",
+    "verified": {
+      "industry": "research",
+      "employees": 6200,
+      "linkedin_url": "http://www.linkedin.com/company/anthropicresearch",
+      "hq": "Cambridge, Massachusetts, United States",
+      "headcount_12mo_growth": 0.9928639391056137,
+      "discovered_via_job_title_filter": [
+        "AI enablement",
+        "AI adoption",
+        "AI transformation"
+      ],
+      "job_postings": {
+        "total": 100,
+        "unique_titles": 94,
+        "ai_total": 7,
+        "ai_non_engineering": 1,
+        "ai_non_engineering_titles": [
+          "Anthropic Fellows Program, ML Systems & Reinforcement Learning"
+        ]
+      },
+      "decision_maker_titles": [
+        "Chief People Officer",
+        "Director - AI/ML",
+        "Director of AI Engineering",
+        "Head of AI Controls Innovation and Audit",
+        "Head of AI Engineering",
+        "Head of AI Safeguards Tech",
+        "Head of Applied AI",
+        "Industry AI Transformation, Life Sciences",
+        "Vice President of AI Research",
+        "Vice President of Artificial Intelligence Research"
+      ],
+      "news_evidence": [
+        {
+          "title": "How employment is changing at Anthropic \\ Anthropic",
+          "url": "https://www.anthropic.com/research/employment-at-anthropic",
+          "age": "October 16, 2026"
+        },
+        {
+          "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier | TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+          "age": "2 days ago"
+        },
+        {
+          "title": "Anthropic doesn\u2019t like hiring Chinese, half of OpenAI and Anthropic employees dating each other: Researcher - India Today",
+          "url": "https://www.indiatoday.in/technology/news/story/anthropic-doesnt-like-hiring-chinese-half-of-openai-and-anthropic-employees-dating-each-other-researcher-3050035-2026-11-30",
+          "age": "2 days ago"
+        },
+        {
+          "title": "Scoop: Anthropic and OpenAI employees fear unreleased AI models are too unsafe to release",
+          "url": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks",
+          "age": "1 week ago"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo mixed_companies/search",
+        "at": "2026-12-02T14:55:14+00:00"
+      },
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T14:55:48+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T14:56:50+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T14:56:51+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T14:56:53+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 80,
+      "tier": "A",
+      "components": {
+        "non_software_industry": 20,
+        "scale": 20,
+        "ai_non_eng_hiring": 10,
+        "ai_any_hiring": 5,
+        "ai_leadership": 15,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields above, not AIsa data."
+    }
+  },
+  {
+    "name": "Emirates",
+    "domain": "emirates.com",
+    "apollo_org_id": "5f4a23176e4461000140e1ec",
+    "verified": {
+      "industry": "airlines/aviation",
+      "employees": 125000,
+      "linkedin_url": "http://www.linkedin.com/company/emirates",
+      "hq": "Dubai, Dubai, United Arab Emirates",
+      "headcount_12mo_growth": 0.02110562191232568,
+      "discovered_via_job_title_filter": [
+        "AI enablement",
+        "AI adoption",
+        "AI transformation"
+      ],
+      "job_postings": {
+        "total": 100,
+        "unique_titles": 100,
+        "ai_total": 1,
+        "ai_non_engineering": 1,
+        "ai_non_engineering_titles": [
+          "Business Solutions & Operations Officer \u2013 Loyalty & AI Enablement"
+        ]
+      },
+      "decision_maker_titles": [
+        "Agentic AI Specialist | Senior AI Engineer | Data Scientist | Forward Deployed Engineer",
+        "Chief Architect (dnata) | CAIO | Head of AI | Strategy | Planning | Innovation",
+        "Head of AI & Web3",
+        "Head of Generative AI and Immersive Platforms",
+        "Innovation, AI & Web3"
+      ],
+      "news_evidence": [
+        {
+          "title": "UAE National Day 2026: Top AI prompts to generate Eid Al Etihad wishes and greetings",
+          "url": "https://me.mashable.com/tech/78799/uae-national-day-2026-top-ai-prompts-to-generate-eid-al-etihad-wishes-and-greetings",
+          "age": "2 days ago"
+        },
+        {
+          "title": "UAE Partners with Nine Tech Firms to Train 80,000 Employees in Agentic AI",
+          "url": "https://analyticsinsight.ae/news/uae-partners-with-nine-tech-firms-to-train-80000-employees-in-agentic-ai",
+          "age": "4 days ago"
+        },
+        {
+          "title": "AI used by 85 per cent of UAE workers but they worry it will take their jobs | The National",
+          "url": "https://thenationalnews.com/news/uae/2026/11/05/ai-used-by-85-per-cent-of-uae-workers-but-they-worry-it-will-take-their-jobs",
+          "age": "1 month ago"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo mixed_companies/search",
+        "at": "2026-12-02T14:55:15+00:00"
+      },
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T14:55:52+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T14:56:57+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T14:56:58+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T14:56:59+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 80,
+      "tier": "A",
+      "components": {
+        "non_software_industry": 20,
+        "scale": 20,
+        "ai_non_eng_hiring": 10,
+        "ai_any_hiring": 5,
+        "ai_leadership": 15,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields above, not AIsa data."
+    }
+  },
+  {
+    "name": "Samsung Electronics",
+    "domain": "samsung.com",
+    "apollo_org_id": "6279918b8850d6008dc3a5d2",
+    "verified": {
+      "industry": "electrical/electronic manufacturing",
+      "employees": 129000,
+      "linkedin_url": "http://www.linkedin.com/company/samsung-electronics",
+      "hq": "Yangju-si, Gyeonggi-do, South Korea",
+      "headcount_12mo_growth": 0.004989149989799136,
+      "discovered_via_job_title_filter": [
+        "AI enablement",
+        "AI adoption",
+        "AI transformation"
+      ],
+      "job_postings": {
+        "total": 100,
+        "unique_titles": 100,
+        "ai_total": 1,
+        "ai_non_engineering": 1,
+        "ai_non_engineering_titles": [
+          "Intern, LLM Inference Acceleration Architecture (MoE & Attention\u2013FFN Disaggregation)"
+        ]
+      },
+      "decision_maker_titles": [
+        "AI Transformation",
+        "AI Transformation Lead",
+        "AI Transformation Strategist",
+        "Chief Innovation Officer in AI",
+        "Chief People Officer",
+        "Director of Artificial Intelligence",
+        "Director, Head of AI Strategy Part, AI Strategy Team (CTO)",
+        "SW AI Transformation",
+        "Vice President, AI. Head of AI Research Europe."
+      ],
+      "news_evidence": [
+        {
+          "title": "Law Firm Chief Arrested Over Alleged Role in Chip Tech Leak - Seoul Economic Daily",
+          "url": "https://en.sedaily.com/society/2026/12/02/law-firm-chief-arrested-over-alleged-role-in-chip-tech-leak",
+          "age": "1 hour ago"
+        },
+        {
+          "title": "Samsung turns to AI, outsourcing for clerical work to redeploy staff < GLOBAL < \uae30\uc0ac\ubcf8\ubb38 - IT\uc870\uc120",
+          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002154",
+          "age": "2 days ago"
+        },
+        {
+          "title": "Samsung promotes chip, robotics, AI leaders after record semiconductor earnings",
+          "url": "https://koreajoongangdaily.com/business/samsung-promotes-chip-robotics-ai-leaders-after-record-semiconductor-earnings/12987709",
+          "age": "1 week ago"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo mixed_companies/search",
+        "at": "2026-12-02T14:55:15+00:00"
+      },
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T14:55:57+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T14:57:04+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T14:57:05+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T14:57:06+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 80,
+      "tier": "A",
+      "components": {
+        "non_software_industry": 20,
+        "scale": 20,
+        "ai_non_eng_hiring": 10,
+        "ai_any_hiring": 5,
+        "ai_leadership": 15,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields above, not AIsa data."
+    }
+  },
+  {
+    "name": "EY",
+    "domain": "ey.com",
+    "apollo_org_id": "61b08f747970ba00010fcfa6",
+    "verified": {
+      "industry": "accounting",
+      "employees": 412000,
+      "linkedin_url": "http://www.linkedin.com/company/ernstandyoung",
+      "hq": "England, United Kingdom",
+      "headcount_12mo_growth": 0.07121075568834183,
+      "discovered_via_job_title_filter": [
+        "AI enablement",
+        "AI adoption",
+        "AI transformation"
+      ],
+      "job_postings": {
+        "total": 100,
+        "unique_titles": 45,
+        "ai_total": 2,
+        "ai_non_engineering": 0,
+        "ai_non_engineering_titles": []
+      },
+      "decision_maker_titles": [
+        "AI Transformation",
+        "AI Transformation Lead",
+        "AI Transformation Leader",
+        "AI Transformation Manager",
+        "AI Transformation Senior",
+        "AI Transformation Strategist",
+        "Assistant Director - AI Transformation",
+        "Director & Head of Artificial Intelligence",
+        "Head of AI",
+        "Managing Director | AI Transformation, Leadership, & Capability Building"
+      ],
+      "news_evidence": [
+        {
+          "title": "EU AI Act: Aimie Agents, Aimie IQ, and Agent Builder Studio Pass Compliance Review",
+          "url": "https://globenewswire.com/news-release/2026/12/02/3413666/0/en/eu-ai-act-aimie-agents-aimie-iq-and-agent-builder-studio-pass-compliance-review.html",
+          "age": "8 hours ago"
+        },
+        {
+          "title": "India's AI ambitions run into data and talent roadblocks, EY survey finds",
+          "url": "https://thefederal.com/category/business/indias-ai-ambitions-run-into-data-and-talent-roadblocks-ey-survey-finds-264755",
+          "age": "6 minutes ago"
+        },
+        {
+          "title": "Lack of AI-ready data biggest hurdle to AI adoption in India's tax and finance functions: EY survey - The Tribune",
+          "url": "https://tribuneindia.com/news/ai-adoption/lack-of-ai-ready-data-biggest-hurdle-to-ai-adoption-in-indias-tax-and-finance-functions-ey-survey",
+          "age": "6 hours ago"
+        },
+        {
+          "title": "EY US to embed AI engineers in audit teams",
+          "url": "https://big4news.com/p/ey-us-ai-engineers-audit-teams",
+          "age": "14 hours ago"
+        },
+        {
+          "title": "EY Partner Urges Firms To Balance AI Innovation With Responsible Oversight",
+          "url": "https://menafn.com/1112047528/EY-Partner-Urges-Firms-To-Balance-AI-Innovation-With-Responsible-Oversight",
+          "age": "2 days ago"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo mixed_companies/search",
+        "at": "2026-12-02T14:55:14+00:00"
+      },
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T14:55:29+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T14:56:10+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T14:56:11+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T14:56:13+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 70,
+      "tier": "A",
+      "components": {
+        "non_software_industry": 20,
+        "scale": 20,
+        "ai_non_eng_hiring": 0,
+        "ai_any_hiring": 5,
+        "ai_leadership": 15,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields above, not AIsa data."
+    }
+  },
+  {
+    "name": "PwC",
+    "domain": "pwc.com",
+    "apollo_org_id": "5f488a7e901b45008c12d237",
+    "verified": {
+      "industry": "accounting",
+      "employees": 299000,
+      "linkedin_url": "http://www.linkedin.com/company/pwc",
+      "hq": "London, United Kingdom",
+      "headcount_12mo_growth": 0.05199194466333946,
+      "discovered_via_job_title_filter": [
+        "AI enablement",
+        "AI adoption",
+        "AI transformation"
+      ],
+      "job_postings": {
+        "total": 100,
+        "unique_titles": 61,
+        "ai_total": 4,
+        "ai_non_engineering": 0,
+        "ai_non_engineering_titles": []
+      },
+      "decision_maker_titles": [
+        "AI Transformation",
+        "Chief AI Officer",
+        "Director - AI Engineering & Transformation",
+        "Head of AI",
+        "Managing Director - Insurance AI Transformation",
+        "Managing Director, AI Transformation, Tax Services",
+        "Senior Director, AI Change & Transformation",
+        "Technology and AI Transformation Director"
+      ],
+      "news_evidence": [
+        {
+          "title": "PwC\u2019s $100M A.I. Training Plan and the Future of Business Education | Observer",
+          "url": "https://observer.com/2026/12/pwc-ai-training-universities-critical-thinking",
+          "age": "19 hours ago"
+        },
+        {
+          "title": "PwC and AWS form a new group to put AI agents to work inside companies",
+          "url": "https://thenextweb.com/news/pwc-aws-intelligent-cloud-group-agentic-ai",
+          "age": "2 days ago"
+        },
+        {
+          "title": "PwC to Establish New Intelligent Cloud Group with AWS | PwC",
+          "url": "https://pwc.com/gx/en/news-room/press-releases/2026/pwc-and-aws-to-accelerate-enterprise-scale-agentic-ai.html",
+          "age": "2 days ago"
+        },
+        {
+          "title": "PwC Plans Intelligent Cloud Group with AWS for Enterprise AI \u2013 Unite.AI",
+          "url": "https://unite.ai/pwc-plans-intelligent-cloud-group-with-aws-for-enterprise-ai",
+          "age": "2 days ago"
+        },
+        {
+          "title": "PwC forms global AI group under AWS agreement \u2014 Arabian Post",
+          "url": "https://thearabianpost.com/pwc-forms-global-ai-group-under-aws-agreement",
+          "age": "1 day ago"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo mixed_companies/search",
+        "at": "2026-12-02T14:55:14+00:00"
+      },
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T14:55:36+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T14:56:17+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T14:56:18+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T14:56:19+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 70,
+      "tier": "A",
+      "components": {
+        "non_software_industry": 20,
+        "scale": 20,
+        "ai_non_eng_hiring": 0,
+        "ai_any_hiring": 5,
+        "ai_leadership": 15,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields above, not AIsa data."
+    }
+  },
+  {
+    "name": "JPMorganChase",
+    "domain": "jpmorganchase.com",
+    "apollo_org_id": "54a139b569702de5b3a05e00",
+    "verified": {
+      "industry": "financial services",
+      "employees": 323000,
+      "linkedin_url": "http://www.linkedin.com/company/jpmorganchase",
+      "hq": "New York, New York, United States",
+      "headcount_12mo_growth": 0.06258032743564797,
+      "discovered_via_job_title_filter": [
+        "AI enablement",
+        "AI adoption",
+        "AI transformation"
+      ],
+      "job_postings": {
+        "total": 100,
+        "unique_titles": 97,
+        "ai_total": 6,
+        "ai_non_engineering": 0,
+        "ai_non_engineering_titles": []
+      },
+      "decision_maker_titles": [
+        "AI Transformation",
+        "AI Transformation, Executive Director",
+        "AVP, AI Transformation",
+        "Engineering Manager (VP) - AI Transformation & Engineering Leadership",
+        "Executive Director, AI Transformation and Enablement",
+        "Executive Director, Head of AI Marketing Transformation",
+        "Head of AI Transformation Office, IAM",
+        "Managing Director, AI Transformation and Operations Strategy",
+        "Vice President, AI Transformation and Operations Strategy",
+        "Vice President, AI Transformation | Global Banking"
+      ],
+      "news_evidence": [
+        {
+          "title": "JPMorgan Chase Technology Stack: Cloud, LLM Suite, Agentic Coding | BankingNewsAI",
+          "url": "https://bankingnewsai.com/banks/jpmorgan-chase/technology-stack",
+          "age": "October 16, 2026"
+        },
+        {
+          "title": "JPMorgan Chase AI Decoded: Data & AI Analyst Program \u2013 Career Services | University of Pennsylvania",
+          "url": "https://careerservices.upenn.edu/events/2026/11/10/jpmorgan-chase-ai-decoded-data-ai-analyst-program",
+          "age": "1 month ago"
+        },
+        {
+          "title": "JPMorgan AI Strategy (2026): Use Cases, Leaders | BankingNewsAI",
+          "url": "https://bankingnewsai.com/banks/jpmorgan-chase",
+          "age": "September 9, 2026"
+        },
+        {
+          "title": "JPMorgan AI Statistics (2026): Users, Spend, Tools | BankingNewsAI",
+          "url": "https://bankingnewsai.com/banks/jpmorgan-chase/ai-statistics",
+          "age": "October 16, 2026"
+        },
+        {
+          "title": "How JPMorgan Chase Uses AI: LLM Suite",
+          "url": "https://imagine.ai/research/jpmorgan-chase",
+          "age": "October 31, 2026"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo mixed_companies/search",
+        "at": "2026-12-02T14:55:14+00:00"
+      },
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T14:55:37+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T14:56:21+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T14:56:23+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T14:56:24+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 70,
+      "tier": "A",
+      "components": {
+        "non_software_industry": 20,
+        "scale": 20,
+        "ai_non_eng_hiring": 0,
+        "ai_any_hiring": 5,
+        "ai_leadership": 15,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields above, not AIsa data."
+    }
+  },
+  {
+    "name": "The Walt Disney Company",
+    "domain": "thewaltdisneycompany.com",
+    "apollo_org_id": "54a12b8f69702d8cfc64b802",
+    "verified": {
+      "industry": "entertainment",
+      "employees": 194000,
+      "linkedin_url": "http://www.linkedin.com/company/the-walt-disney-company",
+      "hq": "Burbank, California, United States",
+      "headcount_12mo_growth": 0.03470800428975334,
+      "discovered_via_job_title_filter": [
+        "AI enablement",
+        "AI adoption",
+        "AI transformation"
+      ],
+      "job_postings": {
+        "total": 100,
+        "unique_titles": 95,
+        "ai_total": 2,
+        "ai_non_engineering": 0,
+        "ai_non_engineering_titles": []
+      },
+      "decision_maker_titles": [
+        "AI & Digital Transformation Executive",
+        "Director, Applied AI",
+        "Director, Finance Products & AI",
+        "Executive Director, AI R&D and Engineering",
+        "Head of AI Safety Policy",
+        "Senior Manager - Finance Transformation AI Lead",
+        "Senior Vice President Data, AI & Technology Strategy",
+        "Senior Vice President, Enterprise Architecture and AI",
+        "VP of Engineering, Applied AI",
+        "Vice President, Technology - Agentic AI and Engineering"
+      ],
+      "news_evidence": [
+        {
+          "title": "The AI Summit New York 2026: Enterprise AI leaders from Fortune 500 firms to convene at summit in December - New York Business Journal",
+          "url": "https://bizjournals.com/newyork/news/2026/12/01/ai-summit-enterprise-leaders-fortune-500-convene.html",
+          "age": "1 day ago"
+        },
+        {
+          "title": "Is AI Behind Disney's Layoffs? Here's How the Company Is Actually Using It | the disney food blog",
+          "url": "https://disneyfoodblog.com/2026/11/26/is-ai-behind-disneys-layoffs-heres-how-the-company-is-actually-using-it",
+          "age": "6 days ago"
+        },
+        {
+          "title": "Adobe Signs Multi-Year AI Partnership With The Walt Disney Company",
+          "url": "https://chosun.com/english/industry-en/2026/12/01/TGOVEMDICBGWZP5MG6WZEJP7U4",
+          "age": "2 days ago"
+        },
+        {
+          "title": "Josh D\u2019Amaro Is Dragging Disney Into the AI Era, Kicking and Screaming",
+          "url": "https://archive.ph/wA8iu",
+          "age": "17 hours ago"
+        },
+        {
+          "title": "Disney CEO Josh D\u2019Amaro Unifies AI Under CTO Karandeep Anand | Business Chief",
+          "url": "https://businesschief.com/news/disney-ceo-josh-damaro-centralises-ai-and-meets-resistance",
+          "age": "1 week ago"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo mixed_companies/search",
+        "at": "2026-12-02T14:55:14+00:00"
+      },
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T14:55:45+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T14:56:40+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T14:56:41+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T14:56:42+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 70,
+      "tier": "A",
+      "components": {
+        "non_software_industry": 20,
+        "scale": 20,
+        "ai_non_eng_hiring": 0,
+        "ai_any_hiring": 5,
+        "ai_leadership": 15,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields above, not AIsa data."
+    }
+  },
+  {
+    "name": "Schneider Electric",
+    "domain": "se.com",
+    "apollo_org_id": "5a9f5606a6da98d954deb858",
+    "verified": {
+      "industry": "machinery",
+      "employees": 158000,
+      "linkedin_url": "http://www.linkedin.com/company/schneider-electric",
+      "hq": "Rueil-Malmaison, Ile-de-France, France",
+      "headcount_12mo_growth": 0.03601716942179447,
+      "discovered_via_job_title_filter": [
+        "AI enablement",
+        "AI adoption",
+        "AI transformation"
+      ],
+      "job_postings": {
+        "total": 100,
+        "unique_titles": 100,
+        "ai_total": 0,
+        "ai_non_engineering": 0,
+        "ai_non_engineering_titles": []
+      },
+      "decision_maker_titles": [
+        "AI Transformation Leader",
+        "AI Transformation Professional",
+        "Analytics & AI Transformation Leader",
+        "Artificial Intelligence Transformation Leader",
+        "Chief AI Transformation Officer",
+        "Director, AI Transformation",
+        "Head of AI Ecosystem Business Operations & Transformation - Global",
+        "Senior Vice President, Power Systems AI Transformation"
+      ],
+      "news_evidence": [
+        {
+          "title": "Schneider Electric and Veolia announce partnership to advance lifecycle services for data center liquid cooling",
+          "url": "https://globenewswire.com/news-release/2026/12/01/3412645/0/en/schneider-electric-and-veolia-announce-partnership-to-advance-lifecycle-services-for-data-center-liquid-cooling.html",
+          "age": "1 day ago"
+        },
+        {
+          "title": "Schneider Electric And Delta Electronics Partner To Accelerate Next-Generation Motion Technology",
+          "url": "https://menafn.com/1112053095/Schneider-Electric-And-Delta-Electronics-Partner-To-Accelerate-Next-Generation-Motion-Technology",
+          "age": "15 hours ago"
+        },
+        {
+          "title": "Schneider Electric, Nestl\u00e9\u2019s Project To Decarbonise Cooling | Sustainability Magazine",
+          "url": "https://sustainabilitymag.com/news/schneider-electric-and-nestles",
+          "age": "1 day ago"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo mixed_companies/search",
+        "at": "2026-12-02T14:55:14+00:00"
+      },
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T14:55:47+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T14:56:47+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T14:56:48+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T14:56:49+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 65,
+      "tier": "B",
+      "components": {
+        "non_software_industry": 20,
+        "scale": 20,
+        "ai_non_eng_hiring": 0,
+        "ai_any_hiring": 0,
+        "ai_leadership": 15,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields above, not AIsa data."
+    }
+  },
+  {
+    "name": "Citi",
+    "domain": "citi.com",
+    "apollo_org_id": "5592234f7369641739ce2f00",
+    "verified": {
+      "industry": "financial services",
+      "employees": 217000,
+      "linkedin_url": "http://www.linkedin.com/company/citi",
+      "hq": "New York, New York, United States",
+      "headcount_12mo_growth": 0.01779062154290746,
+      "discovered_via_job_title_filter": [
+        "AI enablement",
+        "AI adoption",
+        "AI transformation"
+      ],
+      "job_postings": {
+        "total": 100,
+        "unique_titles": 99,
+        "ai_total": 0,
+        "ai_non_engineering": 0,
+        "ai_non_engineering_titles": []
+      },
+      "decision_maker_titles": [
+        "AVP AI Transformation Lead - KYC Modernization",
+        "Director - Data Governance & AI Transformation",
+        "Director | Head of Engineering and AI Transformation - Finance",
+        "Director \u2013 Operating Model & AI Transformation",
+        "Director, Global Head of Core Banking & Liquidities AI Transformation",
+        "Director, Head of AI",
+        "Senior Director of AI Strategy and Transformation",
+        "Senior Vice President - AI Transformation & Wealth Programs",
+        "Vice President - AI Enablement and Agentic AI Transformation",
+        "Vice President - AI Transformation and Enablement"
+      ],
+      "news_evidence": [
+        {
+          "title": "Superpowerdaily",
+          "url": "https://superpowerdaily.com/posts/citi-puts-outside-ai-agent-activity-on-customers-but-federal-protections-still-apply",
+          "age": "3 days ago"
+        },
+        {
+          "title": "Citi says AI banking assistant actions may be treated as authorized | Fox News",
+          "url": "https://www.foxnews.com/tech/banks-warn-ai-agents-could-leave-you-paying-mistakes",
+          "age": "3 days ago"
+        },
+        {
+          "title": "JPMorgan, BofA and Citi have a warning about AI and your money - TheStreet",
+          "url": "https://thestreet.com/markets/jpmorgan-bofa-and-citi-have-a-warning-about-ai-and-your-money",
+          "age": "1 day ago"
+        },
+        {
+          "title": "Citi Put 14,000 Engineers on an AI Coding Agent and Cut Vendor Spend 30 Percent: What Actually Gets Replaced - DEV Community",
+          "url": "https://dev.to/dolitlabs/citi-put-14000-engineers-on-an-ai-coding-agent-and-cut-vendor-spend-30-percent-what-actually-gets-3204",
+          "age": "2 days ago"
+        },
+        {
+          "title": "JPMorgan, Citi, Bank of America warn customers they could be liable for AI agents' mistakes | Hindustan Times",
+          "url": "https://hindustantimes.com/world-news/us-news/jpmorgan-citi-bank-of-america-warn-customers-they-could-be-liable-for-ai-agents-mistakes-101795954329652.html",
+          "age": "3 days ago"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "source": "AIsa > Apollo mixed_companies/search",
+        "at": "2026-12-02T14:55:14+00:00"
+      },
+      {
+        "source": "AIsa > Apollo organizations/enrich",
+        "at": "2026-12-02T14:55:49+00:00"
+      },
+      {
+        "source": "AIsa > Apollo job_postings",
+        "at": "2026-12-02T14:56:54+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Apollo mixed_people/api_search",
+        "at": "2026-12-02T14:56:55+00:00",
+        "status": "ok"
+      },
+      {
+        "source": "AIsa > Brave news/search",
+        "at": "2026-12-02T14:56:56+00:00",
+        "status": "ok"
+      }
+    ],
+    "inferred": {
+      "score": 65,
+      "tier": "B",
+      "components": {
+        "non_software_industry": 20,
+        "scale": 20,
+        "ai_non_eng_hiring": 0,
+        "ai_any_hiring": 0,
+        "ai_leadership": 15,
+        "public_evidence": 10
+      },
+      "note": "Fit score is SignalAF's weighting of the verified fields above, not AIsa data."
+    }
+  }
+]
