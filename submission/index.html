@@ -58,6 +58,20 @@ footer{border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:va
 </div>
 
 <section>
+  <h2>What we built</h2>
+  <p><strong>signalaf-intel</strong> is an MCP server, plus a batch command-line tool, that runs on AIsa. Any MCP client (Claude, Cursor and others) can ask it to find or profile organizations that are adopting AI. Code, tests and results: <a href="https://github.com/SunrisesIllNeverSee/signalaf-aisa-intel">github.com/SunrisesIllNeverSee/signalaf-aisa-intel</a></p>
+  <div class="tbl"><table>
+    <thead><tr><th>MCP tool</th><th>What it does</th><th class="r">Cost</th></tr></thead>
+    <tbody>
+      <tr><td class="num">estimate_cost</td><td>Quotes the cost from AIsa's published prices before anything is spent</td><td class="r num">free</td></tr>
+      <tr><td class="num">profile_org</td><td>Profiles one organization by domain: industry, headcount, AI roles inside and outside engineering, AI-leader titles, candidate news and a fit score</td><td class="r num">$0.057</td></tr>
+      <tr><td class="num">scan_ai_adoption</td><td>Discovers and profiles organizations hiring AI-adoption roles, and stops at the budget you set</td><td class="r num">~$0.07/org</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Live check over MCP: <span class="num">profile_org("unilever.com")</span> returned consumer goods, 97k staff, a “Senior Manager – Agentic FinOps” role and a “Chief Digital &amp; AI Officer”, using 4 calls for $0.0565.</p>
+</section>
+
+<section>
   <h2>1 · Business need</h2>
   <p>SignalAF publishes SigRank, a set of benchmarks of how people actually operate AI, measured from real usage. Our buyers are organizations putting AI into everyday work <strong>outside engineering</strong>: finance, HR, legal, commercial and operations. Until now we found them by hand, through news and LinkedIn browsing. That doesn't scale, and it leaves no evidence trail.</p>
 </section>

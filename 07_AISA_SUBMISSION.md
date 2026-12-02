@@ -1,5 +1,8 @@
 # SigRank × AIsa: finding where AI is entering the workforce
 
+## What we built
+**signalaf-intel** is an MCP server and CLI on AIsa. Its tools are `estimate_cost` (free quote), `profile_org(domain)` (~$0.057) and `scan_ai_adoption(budget_usd, limit)`. Code: https://github.com/SunrisesIllNeverSee/signalaf-aisa-intel. Live MCP check: `profile_org("unilever.com")` returned 4 calls for $0.0565.
+
 ## 1. Business need
 SignalAF (SigRank) publishes benchmarks of how people actually operate AI, measured from real usage. Our buyers are organizations putting AI into everyday work **outside engineering**: finance, HR, legal, commercial, operations. Until now we found them by hand, through news and LinkedIn browsing. That doesn't scale, and it leaves no evidence trail.
 
