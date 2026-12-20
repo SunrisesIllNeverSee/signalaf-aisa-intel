@@ -1,0 +1,33 @@
+name: Tests
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Import smoke
+        run: python -c "import src.intel"
+      - name: Test count floor (suite must not shrink or vanish)
+        run: |
+          n=$(python -m pytest --collect-only -q | grep -c '::')
+          echo "collected $n tests"
+          [ "$n" -ge 16 ] || { echo "expected at least 16 tests"; exit 1; }
+      - run: python -m pytest -q

@@ -1,0 +1,24 @@
+version: 2
+updates:
+  # Python deps (requirements.txt). Separate patch and minor groups; majors stay ungrouped (manual).
+  # Eligible PRs are auto-merged by dependabot-automerge.yml once the required `tests` check passes.
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    groups:
+      patch:
+        update-types:
+          - patch
+      minor:
+        update-types:
+          - minor
+  # Action versions: always manual (workflow changes are held by the auto-merge policy).
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 3
